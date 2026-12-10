@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Exercise: put chairs in order</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2340C8}a:hover{color:#1A2F96}
+button{font-family:inherit;cursor:pointer}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; background: #F5F3EF; display: flex; flex-direction: column; padding: 16px 20px 28px; gap: 16px; position: relative; overflow: hidden; font-family: Inter, system-ui, sans-serif; color: #18181A">
+
+<div style="display: flex; align-items: center; gap: 12px">
+  <a href="Main.dc.html" aria-label="Close lesson" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: #5E5B57">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </a>
+  <div style="flex: 1; height: 14px; border-radius: 7px; background: #E2DED6; overflow: hidden">
+    <div style="width: 42%; height: 100%; border-radius: 7px; background: #2340C8"></div>
+  </div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 4px">
+  <div style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #2340C8">TIMELINE</div>
+  <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.25">Put these chairs in order, oldest first</h1>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 8px">
+  <sc-for list="{{slots}}" as="s" hint-placeholder-count="4">
+    <sc-if value="{{s.empty}}" hint-placeholder-val="{{true}}">
+      <div style="height: 56px; box-sizing: border-box; border: 2px dashed #CFCAC0; border-radius: 14px; display: flex; align-items: center; padding: 0 14px; gap: 12px; color: #8A867F; font-weight: 700; font-size: 15px">{{s.num}}</div>
+    </sc-if>
+    <sc-if value="{{s.filled}}" hint-placeholder-val="{{false}}">
+      <button onClick="{{s.remove}}" aria-label="Remove {{s.name}}" style="height: 56px; box-sizing: border-box; border: 2px solid #E2DED6; border-radius: 14px; background: #FFFFFF; display: flex; align-items: center; padding: 0 14px; gap: 12px; text-align: left; color: #18181A">
+        <span style="width: 24px; height: 24px; flex: none; border-radius: 50%; background: #2340C8; color: #FFFFFF; font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center">{{s.num}}</span>
+        <svg width="40" height="40" viewBox="0 0 120 120" fill="none" stroke="#18181A" stroke-width="6" stroke-linecap="round" aria-hidden="true">
+          <sc-if value="{{s.isEgypt}}" hint-placeholder-val="{{false}}"><path d="M28 58Q60 70 92 58"/><path d="M34 62L86 104M86 62L34 104"/><path d="M26 104h20M74 104h20"/></sc-if>
+          <sc-if value="{{s.isKlismos}}" hint-placeholder-val="{{false}}"><path d="M34 70h52"/><path d="M40 70Q30 95 18 112"/><path d="M80 70Q92 95 104 112"/><path d="M82 70Q86 46 94 30"/><path d="M88 27Q102 30 108 42"/></sc-if>
+          <sc-if value="{{s.isWindsor}}" hint-placeholder-val="{{false}}"><path d="M30 70h60"/><path d="M38 72L28 110M82 72L92 110"/><path d="M33 92h54"/><path d="M34 70C34 18 86 18 86 70"/><path d="M48 70V34M60 70V28M72 70V34"/></sc-if>
+          <sc-if value="{{s.isChip}}" hint-placeholder-val="{{false}}"><path d="M32 70h56"/><path d="M36 72v38M84 72v38"/><path d="M36 70V22M84 70V22"/><path d="M33 22Q60 12 87 22"/><path d="M54 68Q46 46 55 26M66 68Q74 46 65 26"/></sc-if>
+        </svg>
+        <span style="font-size: 15px; font-weight: 600">{{s.name}}</span>
+      </button>
+    </sc-if>
+  </sc-for>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+  <sc-for list="{{bank}}" as="b" hint-placeholder-count="4">
+    <button onClick="{{b.pick}}" style="height: 100px; border: 2px solid #E2DED6; border-bottom-width: 4px; border-radius: 16px; background: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; color: #18181A; padding: 8px">
+      <svg width="52" height="52" viewBox="0 0 120 120" fill="none" stroke="#18181A" stroke-width="5" stroke-linecap="round" aria-hidden="true">
+        <sc-if value="{{b.isEgypt}}" hint-placeholder-val="{{false}}"><path d="M28 58Q60 70 92 58"/><path d="M34 62L86 104M86 62L34 104"/><path d="M26 104h20M74 104h20"/></sc-if>
+        <sc-if value="{{b.isKlismos}}" hint-placeholder-val="{{false}}"><path d="M34 70h52"/><path d="M40 70Q30 95 18 112"/><path d="M80 70Q92 95 104 112"/><path d="M82 70Q86 46 94 30"/><path d="M88 27Q102 30 108 42"/></sc-if>
+        <sc-if value="{{b.isWindsor}}" hint-placeholder-val="{{false}}"><path d="M30 70h60"/><path d="M38 72L28 110M82 72L92 110"/><path d="M33 92h54"/><path d="M34 70C34 18 86 18 86 70"/><path d="M48 70V34M60 70V28M72 70V34"/></sc-if>
+        <sc-if value="{{b.isChip}}" hint-placeholder-val="{{false}}"><path d="M32 70h56"/><path d="M36 72v38M84 72v38"/><path d="M36 70V22M84 70V22"/><path d="M33 22Q60 12 87 22"/><path d="M54 68Q46 46 55 26M66 68Q74 46 65 26"/></sc-if>
+      </svg>
+      <span style="font-size: 13px; font-weight: 600">{{b.name}}</span>
+    </button>
+  </sc-for>
+</div>
+
+<div style="flex: 1"></div>
+
+<sc-if value="{{canCheck}}" hint-placeholder-val="{{false}}">
+  <button onClick="{{check}}" style="height: 52px; border: none; border-radius: 14px; background: #2340C8; box-shadow: 0 4px 0 #1A2F96; color: #FFFFFF; font-weight: 700; font-size: 15px; letter-spacing: 0.06em">CHECK</button>
+</sc-if>
+<sc-if value="{{cannotCheck}}" hint-placeholder-val="{{true}}">
+  <button disabled style="height: 52px; border: none; border-radius: 14px; background: #E2DED6; color: #6F6B65; font-weight: 700; font-size: 15px; letter-spacing: 0.06em; cursor: default">CHECK</button>
+</sc-if>
+
+<sc-if value="{{isRight}}" hint-placeholder-val="{{false}}">
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; background: #E3E8FF; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 14px">
+    <div style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; color: #1A2F96">Correct!</div>
+    <div style="font-size: 14px; line-height: 1.45">The Windsor chair appeared in England in the early 1700s, decades before Chippendale's designs of the 1750s.</div>
+    <a href="Complete.dc.html" style="text-decoration: none; height: 52px; border-radius: 14px; background: #2340C8; box-shadow: 0 4px 0 #1A2F96; color: #FFFFFF; font-weight: 700; font-size: 15px; letter-spacing: 0.06em; display: flex; align-items: center; justify-content: center">CONTINUE</a>
+  </div>
+</sc-if>
+<sc-if value="{{isWrong}}" hint-placeholder-val="{{false}}">
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; background: #FDE8E6; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 14px">
+    <div style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; color: #A3261C">Not quite</div>
+    <div style="font-size: 14px; line-height: 1.45">Oldest first: Egyptian folding stool, Greek klismos, Windsor chair, Chippendale chair.</div>
+    <button onClick="{{retry}}" style="height: 52px; border: none; border-radius: 14px; background: #D2382B; box-shadow: 0 4px 0 #A3261C; color: #FFFFFF; font-weight: 700; font-size: 15px; letter-spacing: 0.06em">TRY AGAIN</button>
+  </div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { placed: [], checked: null };
+  }
+  renderVals() {
+    const ITEMS = [
+      { id: 'windsor', name: 'Windsor chair' },
+      { id: 'egypt', name: 'Egyptian folding stool' },
+      { id: 'chip', name: 'Chippendale chair' },
+      { id: 'klismos', name: 'Greek klismos' }
+    ];
+    const ANSWER = ['egypt', 'klismos', 'windsor', 'chip'];
+    const placed = this.state.placed;
+    const checked = this.state.checked;
+    const kind = (id) => ({ isEgypt: id === 'egypt', isKlismos: id === 'klismos', isWindsor: id === 'windsor', isChip: id === 'chip' });
+    const bank = ITEMS.filter((it) => placed.indexOf(it.id) === -1).map((it) => ({
+      ...it, ...kind(it.id),
+      pick: () => { if (!this.state.checked) this.setState({ placed: [...this.state.placed, it.id] }); }
+    }));
+    const slots = [0, 1, 2, 3].map((i) => {
+      const it = ITEMS.find((x) => x.id === placed[i]);
+      if (!it) return { num: i + 1, empty: true, filled: false, name: '', ...kind(''), remove: () => {} };
+      return {
+        ...it, ...kind(it.id), num: i + 1, empty: false, filled: true,
+        remove: () => { if (!this.state.checked) this.setState({ placed: this.state.placed.filter((p) => p !== it.id) }); }
+      };
+    });
+    const canCheck = placed.length === 4 && !checked;
+    return {
+      slots, bank, canCheck, cannotCheck: !canCheck && !checked,
+      isRight: checked === 'right', isWrong: checked === 'wrong',
+      check: () => {
+        const ok = this.state.placed.every((p, i) => p === ANSWER[i]);
+        this.setState({ checked: ok ? 'right' : 'wrong' });
+      },
+      retry: () => this.setState({ placed: [], checked: null })
+    };
+  }
+}
+</script>
+</body>
+</html>

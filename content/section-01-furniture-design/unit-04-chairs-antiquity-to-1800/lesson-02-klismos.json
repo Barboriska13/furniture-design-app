@@ -1,0 +1,40 @@
+{
+  "id": "s01-u04-l02",
+  "section": 1,
+  "unit": 4,
+  "lesson": 2,
+  "title": "The Greek klismos",
+  "concepts": ["klismos", "sabre-legs"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "klismos",
+      "title": "The klismos",
+      "body": "A Greek chair from the 5th century BC. Its legs curve outward like sabres, and the curved backrest wraps around the sitter's shoulders.",
+      "why_it_matters": "Rediscovered around 1800, it became a model for Neoclassical and Regency chairs.",
+      "tags": ["Ancient Greece", "c. 5th century BC", "Wood"],
+      "image": "klismos-side.svg",
+      "labels": ["Concave backrest", "Sabre legs"],
+      "source": "TODO: check against Fiell, 1000 Chairs"
+    }
+  ],
+  "practice": [
+    {
+      "type": "timeline",
+      "concepts": ["klismos"],
+      "prompt": "Put these chairs in order, oldest first",
+      "items": [
+        { "id": "windsor", "name": "Windsor chair" },
+        { "id": "egypt", "name": "Egyptian folding stool" },
+        { "id": "chip", "name": "Chippendale chair" },
+        { "id": "klismos", "name": "Greek klismos" }
+      ],
+      "answer": ["egypt", "klismos", "windsor", "chip"],
+      "feedback": {
+        "correct": "The Windsor chair appeared in England in the early 1700s, decades before Chippendale's designs of the 1750s.",
+        "incorrect": "Oldest first: Egyptian folding stool, Greek klismos, Windsor chair, Chippendale chair."
+      },
+      "source": "TODO: check dates against Fiell, 1000 Chairs"
+    }
+  ]
+}
