@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.1 — 2026-12-10
+
+- Content format: `sources` and `learn_more` on every info card and exercise
+- Sample lesson: checked museum and reference links for the klismos, Windsor and Chippendale
+- Concept card prototype: "Learn more" button
+
 ## v0.1.0 — 2026-12-10
 
 First prototype.

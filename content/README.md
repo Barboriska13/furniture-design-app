@@ -17,6 +17,21 @@ One JSON file per lesson, stored as
 - `learn` — info cards shown first.
 - `practice` — exercises shown after the cards.
 
+## Sources and further reading
+
+Every info card and every exercise carries two lists:
+
+- `sources` — the textbook the facts were checked against: `book`, `author`, `page`. Shown in the app as a small credit line.
+- `learn_more` — 1–4 links for deeper reading: `title`, `site`, `url`. Shown as a "Learn more" button under the card and on the feedback after an exercise.
+
+Preferred sites for `learn_more`: museum collection pages (V&A, The Met, Vitra Design Museum, MoMA, Design Museum London), then Wikipedia. Every link is opened and checked before it is added.
+
+```json
+"learn_more": [
+  { "title": "Klismos chair, 1800–1820", "site": "Victoria and Albert Museum", "url": "https://collections.vam.ac.uk/item/O52956/chair-unknown/" }
+]
+```
+
 ## Exercise types
 
 | `type` | Learner does |

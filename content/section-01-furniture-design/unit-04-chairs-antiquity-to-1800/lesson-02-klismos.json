@@ -15,7 +15,31 @@
       "tags": ["Ancient Greece", "c. 5th century BC", "Wood"],
       "image": "klismos-side.svg",
       "labels": ["Concave backrest", "Sabre legs"],
-      "source": "TODO: check against Fiell, 1000 Chairs"
+      "sources": [
+        { "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }
+      ],
+      "learn_more": [
+        {
+          "title": "Klismos chair, 1800–1820",
+          "site": "Victoria and Albert Museum",
+          "url": "https://collections.vam.ac.uk/item/O52956/chair-unknown/"
+        },
+        {
+          "title": "Side chair attributed to Thomas Hope, ca. 1820",
+          "site": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/204752"
+        },
+        {
+          "title": "American klismos chair, ca. 1825",
+          "site": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/1658"
+        },
+        {
+          "title": "Klismos",
+          "site": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Klismos"
+        }
+      ]
     }
   ],
   "practice": [
@@ -34,7 +58,26 @@
         "correct": "The Windsor chair appeared in England in the early 1700s, decades before Chippendale's designs of the 1750s.",
         "incorrect": "Oldest first: Egyptian folding stool, Greek klismos, Windsor chair, Chippendale chair."
       },
-      "source": "TODO: check dates against Fiell, 1000 Chairs"
+      "sources": [
+        { "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }
+      ],
+      "learn_more": [
+        {
+          "title": "Windsor chair, early 18th century: the earliest documented example",
+          "site": "Leeds Museums & Galleries on Google Arts & Culture",
+          "url": "https://artsandculture.google.com/asset/windsor-chair/WQGPfDtRpja4sQ"
+        },
+        {
+          "title": "Windsor armchair, about 1830–50",
+          "site": "Victoria and Albert Museum",
+          "url": "https://collections.vam.ac.uk/item/O98777/windsor-armchair-simpson-thomas"
+        },
+        {
+          "title": "Thomas Chippendale's Gentleman and Cabinet-Maker's Director (1754)",
+          "site": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/essays/thomas-chippendales-gentleman-and-cabinet-makers-director"
+        }
+      ]
     }
   ]
 }
