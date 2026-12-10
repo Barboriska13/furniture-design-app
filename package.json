@@ -1,6 +1,6 @@
 {
   "name": "furniture-design-app",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Duolingo-style course in furniture and interior design",
   "directories": {
     "doc": "docs"

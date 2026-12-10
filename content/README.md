@@ -24,7 +24,7 @@ Every info card and every exercise carries two lists:
 - `sources` — the textbook the facts were checked against: `book`, `author`, `page`. Shown in the app as a small credit line.
 - `learn_more` — 1–4 links for deeper reading: `title`, `site`, `url`. Shown as a "Learn more" button under the card and on the feedback after an exercise.
 
-Preferred sites for `learn_more`: museum collection pages (V&A, The Met, Vitra Design Museum, MoMA, Design Museum London), then Wikipedia. Every link is opened and checked before it is added.
+Preferred sites for `learn_more`: museum collection pages (V&A, The Met, Vitra Design Museum, MoMA, Design Museum London), then Wikipedia. Every link is opened and checked before it is added. Avoid small institutional sites that block some countries or in-app browsers (Westminster Abbey and the Egypt Centre, Swansea, did not open for users).
 
 ```json
 "learn_more": [

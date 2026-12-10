@@ -1,8 +1,15 @@
 {
   "id": "s01-u04-l01",
   "title": "Egyptian seating",
-  "reward": { "id": "egypt", "name": "Egyptian folding stool" },
-  "concepts": ["egyptian-stool", "folding-stool", "duck-head-legs"],
+  "reward": {
+    "id": "egypt",
+    "name": "Egyptian folding stool"
+  },
+  "concepts": [
+    "egyptian-stool",
+    "folding-stool",
+    "duck-head-legs"
+  ],
   "learn": [
     {
       "type": "concept_card",
@@ -10,10 +17,23 @@
       "title": "Seats as a sign of rank",
       "body": "In ancient Egypt, a raised seat said something about the person on it. Tomb paintings show stools used mainly by people of rank, and examples with ivory inlay were luxury objects, not everyday furniture.",
       "image": "egypt",
-      "tags": ["Ancient Egypt", "Status"],
-      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "tags": [
+        "Ancient Egypt",
+        "Status"
+      ],
+      "sources": [
+        {
+          "book": "1000 Chairs",
+          "author": "Charlotte & Peter Fiell",
+          "page": "TODO"
+        }
+      ],
       "learn_more": [
-        { "title": "Duck-legged stool", "site": "Egypt Centre, Swansea University", "url": "https://www.egypt.swan.ac.uk/?p=678" }
+        {
+          "title": "Folding stool with duck-head legs",
+          "site": "The British Museum",
+          "url": "https://www.britishmuseum.org/collection/object/Y_EA2477"
+        }
       ]
     },
     {
@@ -22,11 +42,28 @@
       "title": "The folding stool",
       "body": "Two interlocking wooden frames, joined by pins so they could fold, carried a leather seat. Light and portable, the folding stool was already in use in the Middle Kingdom, around 2000 BC.",
       "image": "egypt",
-      "labels": ["Leather seat", "Crossed frames"],
-      "tags": ["Middle Kingdom", "c. 2030–1640 BC", "Wood, leather"],
-      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "labels": [
+        "Leather seat",
+        "Crossed frames"
+      ],
+      "tags": [
+        "Middle Kingdom",
+        "c. 2030–1640 BC",
+        "Wood, leather"
+      ],
+      "sources": [
+        {
+          "book": "1000 Chairs",
+          "author": "Charlotte & Peter Fiell",
+          "page": "TODO"
+        }
+      ],
       "learn_more": [
-        { "title": "Folding stool, Middle Kingdom", "site": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/art/collection/search/544252" }
+        {
+          "title": "Folding stool, Middle Kingdom",
+          "site": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/544252"
+        }
       ]
     },
     {
@@ -35,11 +72,29 @@
       "title": "Legs that end in duck heads",
       "body": "In the New Kingdom, folding stools grew more elaborate. Their crossed legs ended in carved duck heads, often with eyes and details inlaid in ivory, where the legs met the floor rails.",
       "image": "egypt",
-      "tags": ["New Kingdom", "c. 1550–1300 BC", "Wood, ivory"],
-      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "tags": [
+        "New Kingdom",
+        "c. 1550–1300 BC",
+        "Wood, ivory"
+      ],
+      "sources": [
+        {
+          "book": "1000 Chairs",
+          "author": "Charlotte & Peter Fiell",
+          "page": "TODO"
+        }
+      ],
       "learn_more": [
-        { "title": "Folding stool, New Kingdom", "site": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/art/collection/search/544795" },
-        { "title": "Folding stool with duck-head legs", "site": "The British Museum", "url": "https://www.britishmuseum.org/collection/object/Y_EA2477" }
+        {
+          "title": "Folding stool, New Kingdom",
+          "site": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/art/collection/search/544795"
+        },
+        {
+          "title": "Folding stool with duck-head legs",
+          "site": "The British Museum",
+          "url": "https://www.britishmuseum.org/collection/object/Y_EA2477"
+        }
       ]
     },
     {
@@ -48,69 +103,131 @@
       "title": "A copy that does not fold",
       "body": "The tomb of Tutankhamun held a stool that imitates the folding stool, duck heads and all, yet is rigid. The form had become a symbol worth copying even when folding was no longer the point.",
       "image": "egypt",
-      "tags": ["Tutankhamun", "Symbol"],
-      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "tags": [
+        "Tutankhamun",
+        "Symbol"
+      ],
+      "sources": [
+        {
+          "book": "1000 Chairs",
+          "author": "Charlotte & Peter Fiell",
+          "page": "TODO"
+        }
+      ],
       "learn_more": [
-        { "title": "Duck-legged stool", "site": "Egypt Centre, Swansea University", "url": "https://www.egypt.swan.ac.uk/?p=678" }
+        {
+          "title": "Duck's head from a folding stool, ca. 1539–1292 BC",
+          "site": "Brooklyn Museum",
+          "url": "https://www.brooklynmuseum.org/objects/117091"
+        }
       ]
     }
   ],
   "practice": [
     {
       "type": "choice",
-      "concepts": ["folding-stool"],
+      "concepts": [
+        "folding-stool"
+      ],
       "prompt": "What made the Egyptian folding stool easy to carry?",
-      "options": ["Two frames joined by pins, with a leather seat", "A solid stone base", "Wheels on two legs", "A seat woven from metal wire"],
+      "options": [
+        "Two frames joined by pins, with a leather seat",
+        "A solid stone base",
+        "Wheels on two legs",
+        "A seat woven from metal wire"
+      ],
       "answer": 0,
       "explain": "Two interlocking frames folded on pins, and the seat was leather."
     },
     {
       "type": "choice",
-      "concepts": ["duck-head-legs"],
+      "concepts": [
+        "duck-head-legs"
+      ],
       "prompt": "Legs ending in carved duck heads are typical of which period?",
-      "options": ["Old Kingdom", "New Kingdom", "Roman Egypt", "Ptolemaic period"],
+      "options": [
+        "Old Kingdom",
+        "New Kingdom",
+        "Roman Egypt",
+        "Ptolemaic period"
+      ],
       "answer": 1,
       "explain": "Duck-head legs appear on New Kingdom folding stools, around 1550–1300 BC."
     },
     {
       "type": "true_false",
-      "concepts": ["egyptian-stool"],
+      "concepts": [
+        "egyptian-stool"
+      ],
       "statement": "Folding stools inlaid with ivory were ordinary furniture for most Egyptians.",
       "answer": false,
       "explain": "Inlaid stools were luxury objects; tomb paintings show stools used by people of rank."
     },
     {
       "type": "choice",
-      "concepts": ["folding-stool"],
+      "concepts": [
+        "folding-stool"
+      ],
       "prompt": "Which drawing shows an Egyptian folding stool?",
       "imageOptions": true,
-      "options": ["egypt", "windsor", "klismos", "chippendale"],
-      "labels": ["Egyptian folding stool", "Windsor chair", "Greek klismos", "Chippendale chair"],
+      "options": [
+        "egypt",
+        "windsor",
+        "klismos",
+        "chippendale"
+      ],
+      "labels": [
+        "Egyptian folding stool",
+        "Windsor chair",
+        "Greek klismos",
+        "Chippendale chair"
+      ],
       "answer": 0,
       "explain": "Crossed legs and a dipped seat are the folding stool's signature."
     },
     {
       "type": "choice",
-      "concepts": ["folding-stool"],
+      "concepts": [
+        "folding-stool"
+      ],
       "prompt": "What was the seat of a folding stool usually made of?",
-      "options": ["Leather", "Bronze", "Glass", "Marble"],
+      "options": [
+        "Leather",
+        "Bronze",
+        "Glass",
+        "Marble"
+      ],
       "answer": 0,
       "explain": "A leather seat stretched between the two frames."
     },
     {
       "type": "match",
-      "concepts": ["folding-stool", "duck-head-legs"],
+      "concepts": [
+        "folding-stool",
+        "duck-head-legs"
+      ],
       "prompt": "Match each clue to what it describes",
       "pairs": [
-        ["Middle Kingdom", "Early folding stools"],
-        ["New Kingdom", "Duck-head legs"],
-        ["Tutankhamun's tomb", "A rigid copy"]
+        [
+          "Middle Kingdom",
+          "Early folding stools"
+        ],
+        [
+          "New Kingdom",
+          "Duck-head legs"
+        ],
+        [
+          "Tutankhamun's tomb",
+          "A rigid copy"
+        ]
       ],
       "explain": "Folding stools appear by the Middle Kingdom, get duck heads in the New Kingdom, and are copied rigidly for Tutankhamun."
     },
     {
       "type": "true_false",
-      "concepts": ["folding-stool"],
+      "concepts": [
+        "folding-stool"
+      ],
       "statement": "Tutankhamun's tomb contained a stool shaped like a folding stool that could not actually fold.",
       "answer": true,
       "explain": "It copies the duck heads and crossed legs but is rigid."

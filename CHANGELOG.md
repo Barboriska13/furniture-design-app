@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.1 — 2026-12-10
+
+- Replaced learn-more links that did not open on phones (Westminster Abbey, Egypt Centre Swansea) with Wikipedia, Britannica, Brooklyn Museum and British Museum pages
+- APK published as a GitHub Release with a permanent download link
+
 ## v0.2.0 — 2026-12-10
 
 First working app, Section 1 only.
