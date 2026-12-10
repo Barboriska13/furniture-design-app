@@ -1,0 +1,108 @@
+{
+  "id": "s01-u04-l04",
+  "title": "The Windsor chair",
+  "reward": { "id": "windsor", "name": "Windsor chair" },
+  "concepts": ["windsor", "stick-construction", "windsor-materials"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "windsor",
+      "title": "A chair for everyone",
+      "body": "Windsor chairs have been made in Britain since the early 1700s. Cheap to make and light to move, they were used by every level of society, in cottages, taverns and grand houses alike.",
+      "image": "windsor",
+      "tags": ["England", "Early 1700s"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Windsor chair, early 18th century: the earliest documented example", "site": "Leeds Museums & Galleries on Google Arts & Culture", "url": "https://artsandculture.google.com/asset/windsor-chair/WQGPfDtRpja4sQ" },
+        { "title": "Windsor chair", "site": "Victoria and Albert Museum", "url": "https://collections.vam.ac.uk/item/O369450/windsor-chair-unknown/" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "stick-construction",
+      "title": "Spindles like wheel spokes",
+      "body": "Legs and back spindles are fitted straight into a thick solid seat, the way spokes fit a wheel hub. The idea is often credited to wheelwrights. Early joints held mechanically, with little need for glue.",
+      "image": "windsor",
+      "labels": ["Spindles", "Solid seat", "Splayed legs"],
+      "tags": ["Construction", "Joinery"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Windsor chair", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Windsor_chair" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "windsor-materials",
+      "title": "The right wood for each part",
+      "body": "Makers chose a wood for each job: a carved elm seat, turned ash or beech for legs and spindles, and bent yew or ash for the hoop of the back. Chairs used outdoors were painted, often green, against the damp.",
+      "image": "windsor",
+      "tags": ["Elm", "Ash", "Yew", "Steam bending"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Windsor armchair by Thomas Simpson, about 1830–50", "site": "Victoria and Albert Museum", "url": "https://collections.vam.ac.uk/item/O98777/windsor-armchair-simpson-thomas" },
+        { "title": "Windsor armchair, about 1750, painted green", "site": "Victoria and Albert Museum", "url": "https://collections.vam.ac.uk/item/O52933/windsor-chair-unknown" }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "choice",
+      "concepts": ["stick-construction"],
+      "prompt": "What is the structural heart of a Windsor chair?",
+      "options": ["A thick solid seat that legs and spindles plug into", "A box frame of four rails", "A single bent steel tube", "An upholstered cushion"],
+      "answer": 0,
+      "explain": "Everything is socketed into the seat."
+    },
+    {
+      "type": "choice",
+      "concepts": ["windsor"],
+      "prompt": "Which drawing shows a Windsor chair?",
+      "imageOptions": true,
+      "options": ["throne", "chippendale", "windsor", "klismos"],
+      "labels": ["Coronation Chair", "Chippendale chair", "Windsor chair", "Greek klismos"],
+      "answer": 2,
+      "explain": "A hoop back filled with thin spindles."
+    },
+    {
+      "type": "match",
+      "concepts": ["windsor-materials"],
+      "prompt": "Match each part to a typical wood",
+      "pairs": [
+        ["Seat", "Elm"],
+        ["Bent hoop", "Yew"],
+        ["Turned legs", "Ash or beech"]
+      ],
+      "explain": "Each wood suits its job: elm resists splitting, yew bends, ash and beech turn well."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["windsor"],
+      "statement": "Windsor chairs were made only for royal palaces.",
+      "answer": false,
+      "explain": "They were cheap and used by all levels of society."
+    },
+    {
+      "type": "choice",
+      "concepts": ["stick-construction"],
+      "prompt": "Which trade is the Windsor's spindle construction often linked to?",
+      "options": ["Wheelwrights", "Blacksmiths", "Upholsterers", "Glassblowers"],
+      "answer": 0,
+      "explain": "Spindles fit the seat like spokes fit a wheel hub."
+    },
+    {
+      "type": "choice",
+      "concepts": ["windsor-materials"],
+      "prompt": "Why were outdoor Windsor chairs usually painted?",
+      "options": ["To protect them from damp", "To hide that they were made of metal", "To show the owner's coat of arms", "To make them heavier"],
+      "answer": 0,
+      "explain": "Paint protected the wood when the chairs were used in gardens."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["windsor"],
+      "statement": "Windsor chairs were already being made in Britain in the early 1700s.",
+      "answer": true,
+      "explain": "The earliest documented example dates from the early 18th century."
+    }
+  ]
+}

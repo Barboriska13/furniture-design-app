@@ -1,0 +1,9 @@
+{
+  "name": "Furniture Design",
+  "short_name": "Furniture",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F3EF",
+  "theme_color": "#2340C8",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

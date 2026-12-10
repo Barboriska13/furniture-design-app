@@ -1,0 +1,76 @@
+{
+  "id": "s01-u04-l06",
+  "title": "Unit checkpoint",
+  "checkpoint": true,
+  "reward": null,
+  "concepts": [],
+  "learn": [],
+  "practice": [
+    {
+      "type": "timeline",
+      "concepts": ["klismos", "windsor", "director"],
+      "prompt": "Put these chairs in order, oldest first",
+      "items": [
+        { "id": "windsor", "name": "Windsor chair" },
+        { "id": "egypt", "name": "Egyptian folding stool" },
+        { "id": "chippendale", "name": "Chippendale chair" },
+        { "id": "klismos", "name": "Greek klismos" }
+      ],
+      "answer": ["egypt", "klismos", "windsor", "chippendale"],
+      "explain": "The Windsor chair appeared in England in the early 1700s, decades before Chippendale's Director of 1754.",
+      "learn_more": [
+        { "title": "Windsor chair, early 18th century", "site": "Leeds Museums & Galleries on Google Arts & Culture", "url": "https://artsandculture.google.com/asset/windsor-chair/WQGPfDtRpja4sQ" },
+        { "title": "Thomas Chippendale's Director (1754)", "site": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/essays/thomas-chippendales-gentleman-and-cabinet-makers-director" }
+      ]
+    },
+    {
+      "type": "timeline",
+      "concepts": ["coronation-chair", "neoclassical-revival", "duck-head-legs"],
+      "prompt": "Put these in order, oldest first",
+      "items": [
+        { "id": "throne", "name": "Coronation Chair" },
+        { "id": "klismos", "name": "Thomas Hope's klismos chairs" },
+        { "id": "egypt", "name": "Duck-head folding stools" }
+      ],
+      "answer": ["egypt", "throne", "klismos"],
+      "explain": "New Kingdom Egypt (c. 1550–1300 BC), then about 1300, then about 1800–1820."
+    },
+    {
+      "type": "match",
+      "concepts": ["klismos", "windsor", "coronation-chair", "director"],
+      "prompt": "Match each chair to a key fact",
+      "pairs": [
+        ["Klismos", "Sabre legs"],
+        ["Windsor", "Spindles in a solid seat"],
+        ["Coronation Chair", "Holds the Stone of Scone"],
+        ["Chippendale", "Published designs, 1754"]
+      ],
+      "explain": "One signature fact per chair."
+    },
+    {
+      "type": "choice",
+      "concepts": ["egyptian-stool", "chair-of-authority"],
+      "prompt": "Which idea links Egyptian stools and medieval thrones?",
+      "options": ["A raised seat showed rank", "Both were made of steel", "Both were mass-produced", "Both had wheels"],
+      "answer": 0,
+      "explain": "In both cultures, who got a proper seat signalled status."
+    },
+    {
+      "type": "choice",
+      "concepts": ["windsor"],
+      "prompt": "Which drawing shows the chair made for everyone, not just the powerful?",
+      "imageOptions": true,
+      "options": ["throne", "windsor", "chippendale", "egypt"],
+      "labels": ["Coronation Chair", "Windsor chair", "Chippendale chair", "Egyptian folding stool"],
+      "answer": 1,
+      "explain": "The cheap, light Windsor was used at every level of society."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["neoclassical-revival"],
+      "statement": "The klismos was forgotten after antiquity and never made again.",
+      "answer": false,
+      "explain": "Neoclassical designers revived it around 1800."
+    }
+  ]
+}

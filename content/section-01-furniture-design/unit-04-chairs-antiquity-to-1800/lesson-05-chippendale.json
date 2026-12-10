@@ -1,0 +1,108 @@
+{
+  "id": "s01-u04-l05",
+  "title": "Chippendale's Director",
+  "reward": { "id": "chippendale", "name": "Chippendale chair" },
+  "concepts": ["director", "ribband-back", "copying-the-back"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "director",
+      "title": "A book that sold a style",
+      "body": "In 1754 London cabinet-maker Thomas Chippendale published The Gentleman and Cabinet-Maker's Director: 160 plates of furniture in the Gothic, Chinese and Modern taste. The book made his name, and 'Chippendale' became a style.",
+      "image": "chippendale",
+      "tags": ["London", "1754", "Pattern book"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Thomas Chippendale's Gentleman and Cabinet-Maker's Director", "site": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/essays/thomas-chippendales-gentleman-and-cabinet-makers-director" },
+        { "title": "The Director, first edition, 1754", "site": "Leeds Museums & Galleries on Google Arts & Culture", "url": "https://artsandculture.google.com/asset/the-gentleman-and-cabinet-maker-s-director-thomas-chippendale/ywFNqj4Zafwhag?hl=en" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "ribband-back",
+      "title": "The ribband-back chair",
+      "body": "Its back splat is carved as knotted, interlaced ribbons. Chippendale called these designs the best he had ever seen. They were so hard to carve that few were made in his lifetime.",
+      "image": "chippendale",
+      "labels": ["Carved splat", "Cabriole legs"],
+      "tags": ["Rococo", "Mahogany"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Side chair after a ribband-back design, ca. 1755–60", "site": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/art/collection/search/837980" },
+        { "title": "Ribband-back chair", "site": "Victoria and Albert Museum", "url": "https://collections.vam.ac.uk/item/O75898/chair-thomas-chippendale-senior/" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "copying-the-back",
+      "title": "Makers copied the back",
+      "body": "Craftsmen across Britain and America worked from the Director. Usually only the chair back was copied from a plate; legs and feet were the maker's choice, such as cabriole legs with ball-and-claw feet in Philadelphia.",
+      "image": "chippendale",
+      "tags": ["Influence", "America"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Chair after Director plate XII", "site": "Victoria and Albert Museum", "url": "https://collections.vam.ac.uk/item/O55006" }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "choice",
+      "concepts": ["director"],
+      "prompt": "In which year was the first edition of the Director published?",
+      "options": ["1700", "1754", "1800", "1851"],
+      "answer": 1,
+      "explain": "It appeared in London in 1754."
+    },
+    {
+      "type": "choice",
+      "concepts": ["director"],
+      "prompt": "Which three 'tastes' did the Director offer?",
+      "options": ["Gothic, Chinese and Modern", "Greek, Roman and Egyptian", "Baroque, Rococo and Neoclassical", "Shaker, Windsor and Arts & Crafts"],
+      "answer": 0,
+      "explain": "Its full title lists the Gothic, Chinese and Modern taste."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["ribband-back"],
+      "statement": "Ribband-back chairs were easy to carve, so thousands were made in the 1750s.",
+      "answer": false,
+      "explain": "They were very hard to carve, and few were made at the time."
+    },
+    {
+      "type": "choice",
+      "concepts": ["copying-the-back"],
+      "prompt": "Which part of a chair did makers usually copy from a Director plate?",
+      "options": ["The back", "The seat cushion", "The castors", "The paint colour"],
+      "answer": 0,
+      "explain": "Legs and feet were left to the maker."
+    },
+    {
+      "type": "choice",
+      "concepts": ["ribband-back"],
+      "prompt": "Which drawing shows a Chippendale chair?",
+      "imageOptions": true,
+      "options": ["egypt", "windsor", "klismos", "chippendale"],
+      "labels": ["Egyptian folding stool", "Windsor chair", "Greek klismos", "Chippendale chair"],
+      "answer": 3,
+      "explain": "A carved central splat between two straight stiles."
+    },
+    {
+      "type": "match",
+      "concepts": ["director", "copying-the-back"],
+      "prompt": "Match the clue to the answer",
+      "pairs": [
+        ["Plates in the Director", "160"],
+        ["Typical Philadelphia foot", "Ball-and-claw"],
+        ["Back carved as ribbons", "Ribband-back"]
+      ],
+      "explain": "The Director's 160 plates spread far, and makers added local touches."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["director"],
+      "statement": "Chippendale's name became a style because of a book.",
+      "answer": true,
+      "explain": "The Director spread his designs across Britain and America."
+    }
+  ]
+}

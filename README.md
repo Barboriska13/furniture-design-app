@@ -19,11 +19,32 @@ The full curriculum spec lives in the Claude doc
 [Interior Design & Architecture Learning App — Curriculum Spec](https://claude.ai/artifact/6roedQ3uFJQFhbYj97AEu9);
 `docs/curriculum.md` keeps a short copy of the course map.
 
+## Get the app
+
+- **Android:** open the repository's **Actions** tab → latest "Android APK" run → download `furniture-design-apk`, unzip and install the `.apk` on the phone (allow installs from unknown sources). Tagged versions also attach the APK to **Releases**.
+- **Web:** https://barboriska13.github.io/furniture-design-app/ (after Pages is switched on: Settings → Pages → Source: GitHub Actions).
+
+Progress (XP, streak, finished lessons, apartment) is saved on the device.
+
+## Run locally
+
+```bash
+npm install
+npm run dev            # web version at http://localhost:5173
+npm run check-content  # validate lesson files
+npm run build          # production build into dist/
+npm run android:sync   # copy the build into the Android project (needs Android Studio to run)
+```
+
 ## Repository layout
 
 | Folder | What lives there |
 | --- | --- |
+| `src/` | The app: React + TypeScript, built with Vite |
+| `android/` | Android wrapper (Capacitor) used to build the APK |
 | `content/` | Lesson content as JSON, one folder per section and unit (format: `content/README.md`) |
+| `scripts/` | Content checker |
+| `.github/workflows/` | APK build and web deploy |
 | `design/` | Screen prototypes, one folder per version |
 | `docs/` | Curriculum map and other project notes |
 

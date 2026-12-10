@@ -34,18 +34,18 @@ Preferred sites for `learn_more`: museum collection pages (V&A, The Met, Vitra D
 
 ## Exercise types
 
-| `type` | Learner does |
-| --- | --- |
-| `identify` | Picks the right image or label |
-| `spot_error` | Taps the mistake in a photo or plan |
-| `place_on_plan` | Drags furniture; clearances are checked |
-| `numeric` | Enters a value in cm or m, with `tolerance` |
-| `estimate` | Sets a slider by eye |
-| `match` | Pairs terms, images or authors |
-| `palette` | Builds a colour scheme |
-| `before_after` | Chooses the better version |
-| `timeline` | Puts items in chronological order |
-| `silhouette` | Names a chair from its outline |
+| `type` | Fields | Learner does |
+| --- | --- | --- |
+| `choice` | `prompt`, `options`, `answer` (index); `imageOptions: true` + `labels` to show chair drawings | Picks one option |
+| `true_false` | `statement`, `answer` (true/false) | Says true or false |
+| `match` | `prompt`, `pairs` ([left, right]) | Pairs left and right items |
+| `timeline` | `prompt`, `items` ({id, name}), `answer` (ids, oldest first) | Puts items in order |
+
+Every exercise may add `explain` (shown after checking), `concepts` and `learn_more`.
+Chair drawings available for `image`, `imageOptions` and timeline item ids: `egypt`, `klismos`, `throne`, `windsor`, `chippendale` (see `src/Chair.tsx`).
+Run `npm run check-content` after editing.
+
+Planned types: `spot_error`, `place_on_plan`, `numeric`, `estimate`, `palette`, `before_after`.
 
 ## Rules
 

@@ -1,0 +1,106 @@
+{
+  "id": "s01-u04-l03",
+  "title": "Medieval chairs of power",
+  "reward": { "id": "throne", "name": "Gothic throne chair" },
+  "concepts": ["chair-of-authority", "coronation-chair", "gothic-chair"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "chair-of-authority",
+      "title": "A chair meant authority",
+      "body": "In medieval Europe most people sat on benches, stools or chests. A chair with arms and a high back was reserved for the most important person in the room. That is why we still say someone 'chairs' a meeting.",
+      "image": "throne",
+      "tags": ["Middle Ages", "Status"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": []
+    },
+    {
+      "type": "concept_card",
+      "concept": "coronation-chair",
+      "title": "The Coronation Chair",
+      "body": "Made of oak around 1300 for King Edward I of England, it was built to hold the Stone of Scone, taken from Scotland in 1296. It has stood at the centre of English and British coronations for over 700 years.",
+      "image": "throne",
+      "labels": ["Gabled back", "Space for the stone"],
+      "tags": ["England", "c. 1300", "Oak"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "The Coronation Chair", "site": "Westminster Abbey", "url": "https://www.westminster-abbey.org/about-the-abbey/history/the-coronation-chair" },
+        { "title": "Coronation Chair", "site": "Britannica", "url": "https://www.britannica.com/topic/Coronation-Chair" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "gothic-chair",
+      "title": "Gothic architecture in wood",
+      "body": "Grand medieval chairs borrowed from church architecture: a tall gabled back, pinnacles and pointed arches. The Coronation Chair was once covered in gold leaf, coloured glass and paintings of birds, foliage and animals.",
+      "image": "throne",
+      "tags": ["Gothic", "Gilding"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Coronation Chair prepared for historic role", "site": "Westminster Abbey", "url": "https://westminster-abbey.org/abbey-news/coronation-chair-prepared-for-historic-role" }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "choice",
+      "concepts": ["chair-of-authority"],
+      "prompt": "In medieval Europe, who usually sat in a chair with arms and a high back?",
+      "options": ["The most important person present", "Servants", "Children", "Everyone at the table"],
+      "answer": 0,
+      "explain": "Others sat on benches, stools or chests."
+    },
+    {
+      "type": "choice",
+      "concepts": ["coronation-chair"],
+      "prompt": "What was the Coronation Chair built to hold?",
+      "options": ["The Stone of Scone", "The crown jewels", "A holy relic of Edward the Confessor", "Royal documents"],
+      "answer": 0,
+      "explain": "Edward I took the Stone of Scone from Scotland in 1296 and had the chair made to enclose it."
+    },
+    {
+      "type": "choice",
+      "concepts": ["coronation-chair"],
+      "prompt": "What wood is the Coronation Chair made of?",
+      "options": ["Oak", "Mahogany", "Elm", "Bamboo"],
+      "answer": 0,
+      "explain": "It is oak, originally gilded."
+    },
+    {
+      "type": "choice",
+      "concepts": ["gothic-chair"],
+      "prompt": "Which drawing shows a Gothic throne chair?",
+      "imageOptions": true,
+      "options": ["windsor", "klismos", "throne", "egypt"],
+      "labels": ["Windsor chair", "Greek klismos", "Coronation Chair", "Egyptian folding stool"],
+      "answer": 2,
+      "explain": "A tall gabled back and a box-like base are Gothic signatures."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["gothic-chair"],
+      "statement": "The Coronation Chair was originally plain, unpainted wood.",
+      "answer": false,
+      "explain": "It was covered in gold leaf, coloured glass and painted decoration."
+    },
+    {
+      "type": "choice",
+      "concepts": ["coronation-chair"],
+      "prompt": "Roughly how old is the Coronation Chair?",
+      "options": ["About 200 years", "About 450 years", "More than 700 years", "About 2,000 years"],
+      "answer": 2,
+      "explain": "It was made around 1300."
+    },
+    {
+      "type": "match",
+      "concepts": ["coronation-chair", "gothic-chair"],
+      "prompt": "Match each clue to the Coronation Chair",
+      "pairs": [
+        ["Commissioned by", "Edward I"],
+        ["Made around", "1300"],
+        ["Style", "Gothic"]
+      ],
+      "explain": "Edward I's oak Gothic chair of about 1300."
+    }
+  ]
+}

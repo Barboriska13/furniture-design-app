@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.2.0 — 2026-12-10
+
+First working app, Section 1 only.
+
+- Web app (React + Vite) and Android APK (Capacitor), built by GitHub Actions
+- Unit 4 "Chairs I: Antiquity to 1800": 5 lessons and a checkpoint, 16 info cards, 41 exercises
+- Learn → Practice lessons; wrong answers return at the end of the lesson; no lives
+- Exercise types: choice (text or drawings), true/false, match, timeline
+- XP, daily streak, review mode weighted to past mistakes, apartment that collects a chair per lesson
+- Learn more links on every card; content checker script
+
 ## v0.1.1 — 2026-12-10
 
 - Content format: `sources` and `learn_more` on every info card and exercise

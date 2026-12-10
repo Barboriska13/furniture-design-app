@@ -1,83 +1,108 @@
 {
   "id": "s01-u04-l02",
-  "section": 1,
-  "unit": 4,
-  "lesson": 2,
   "title": "The Greek klismos",
-  "concepts": ["klismos", "sabre-legs"],
+  "reward": { "id": "klismos", "name": "Klismos chair" },
+  "concepts": ["klismos", "sabre-legs", "neoclassical-revival"],
   "learn": [
     {
       "type": "concept_card",
       "concept": "klismos",
       "title": "The klismos",
       "body": "A Greek chair from the 5th century BC. Its legs curve outward like sabres, and the curved backrest wraps around the sitter's shoulders.",
-      "why_it_matters": "Rediscovered around 1800, it became a model for Neoclassical and Regency chairs.",
-      "tags": ["Ancient Greece", "c. 5th century BC", "Wood"],
-      "image": "klismos-side.svg",
+      "image": "klismos",
       "labels": ["Concave backrest", "Sabre legs"],
-      "sources": [
-        { "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }
-      ],
+      "tags": ["Ancient Greece", "c. 5th century BC", "Wood"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
       "learn_more": [
-        {
-          "title": "Klismos chair, 1800–1820",
-          "site": "Victoria and Albert Museum",
-          "url": "https://collections.vam.ac.uk/item/O52956/chair-unknown/"
-        },
-        {
-          "title": "Side chair attributed to Thomas Hope, ca. 1820",
-          "site": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/art/collection/search/204752"
-        },
-        {
-          "title": "American klismos chair, ca. 1825",
-          "site": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/art/collection/search/1658"
-        },
-        {
-          "title": "Klismos",
-          "site": "Wikipedia",
-          "url": "https://en.wikipedia.org/wiki/Klismos"
-        }
+        { "title": "Klismos", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Klismos" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "sabre-legs",
+      "title": "Light and stable",
+      "body": "The tapered legs sweep forward at the front and backward at the rear, so the chair resists tipping while staying light. A Greek vase painting shows a satyr carrying a klismos on his shoulder.",
+      "image": "klismos",
+      "tags": ["Stability", "Lightness"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Klismos", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Klismos" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "neoclassical-revival",
+      "title": "Back in fashion around 1800",
+      "body": "Neoclassical designers revived the klismos. In London, Thomas Hope designed klismos chairs for his house in Duchess Street; makers in Britain and America copied the form, often painting it in black and terracotta like Greek vases.",
+      "image": "klismos",
+      "tags": ["Neoclassicism", "Regency", "c. 1800–1830"],
+      "sources": [{ "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Klismos chair, 1800–1820", "site": "Victoria and Albert Museum", "url": "https://collections.vam.ac.uk/item/O52956/chair-unknown/" },
+        { "title": "Side chair attributed to Thomas Hope, ca. 1820", "site": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/art/collection/search/204752" },
+        { "title": "American klismos chair, ca. 1825", "site": "The Metropolitan Museum of Art", "url": "https://www.metmuseum.org/art/collection/search/1658" }
       ]
     }
   ],
   "practice": [
     {
-      "type": "timeline",
+      "type": "choice",
+      "concepts": ["sabre-legs"],
+      "prompt": "What are the klismos's outward-curving legs called?",
+      "options": ["Sabre legs", "Cabriole legs", "Turned legs", "Bun feet"],
+      "answer": 0,
+      "explain": "They curve like a sabre blade."
+    },
+    {
+      "type": "choice",
       "concepts": ["klismos"],
-      "prompt": "Put these chairs in order, oldest first",
-      "items": [
-        { "id": "windsor", "name": "Windsor chair" },
-        { "id": "egypt", "name": "Egyptian folding stool" },
-        { "id": "chip", "name": "Chippendale chair" },
-        { "id": "klismos", "name": "Greek klismos" }
+      "prompt": "Which drawing shows a klismos?",
+      "imageOptions": true,
+      "options": ["chippendale", "klismos", "egypt", "throne"],
+      "labels": ["Chippendale chair", "Greek klismos", "Egyptian folding stool", "Coronation Chair"],
+      "answer": 1,
+      "explain": "Look for splayed sabre legs and a curved backrest."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["sabre-legs"],
+      "statement": "The klismos was so heavy that it had to stay in one place.",
+      "answer": false,
+      "explain": "It was light: a vase painting shows a satyr carrying one on his shoulder."
+    },
+    {
+      "type": "choice",
+      "concepts": ["klismos"],
+      "prompt": "When did the klismos first appear?",
+      "options": ["Around the 5th century BC", "Around AD 1300", "Around 1750", "Around 1900"],
+      "answer": 0,
+      "explain": "It is a Greek chair of the 5th century BC."
+    },
+    {
+      "type": "choice",
+      "concepts": ["neoclassical-revival"],
+      "prompt": "Who designed early klismos chairs for his London house in Duchess Street?",
+      "options": ["Thomas Hope", "Thomas Chippendale", "William Morris", "Marcel Breuer"],
+      "answer": 0,
+      "explain": "Thomas Hope, a collector and designer of the Neoclassical period."
+    },
+    {
+      "type": "match",
+      "concepts": ["klismos", "sabre-legs"],
+      "prompt": "Match each part to its job",
+      "pairs": [
+        ["Curved backrest", "Supports the shoulders"],
+        ["Front and back legs splayed", "Keeps the chair from tipping"],
+        ["Thin tapered legs", "Keep the chair light"]
       ],
-      "answer": ["egypt", "klismos", "windsor", "chip"],
-      "feedback": {
-        "correct": "The Windsor chair appeared in England in the early 1700s, decades before Chippendale's designs of the 1750s.",
-        "incorrect": "Oldest first: Egyptian folding stool, Greek klismos, Windsor chair, Chippendale chair."
-      },
-      "sources": [
-        { "book": "1000 Chairs", "author": "Charlotte & Peter Fiell", "page": "TODO" }
-      ],
-      "learn_more": [
-        {
-          "title": "Windsor chair, early 18th century: the earliest documented example",
-          "site": "Leeds Museums & Galleries on Google Arts & Culture",
-          "url": "https://artsandculture.google.com/asset/windsor-chair/WQGPfDtRpja4sQ"
-        },
-        {
-          "title": "Windsor armchair, about 1830–50",
-          "site": "Victoria and Albert Museum",
-          "url": "https://collections.vam.ac.uk/item/O98777/windsor-armchair-simpson-thomas"
-        },
-        {
-          "title": "Thomas Chippendale's Gentleman and Cabinet-Maker's Director (1754)",
-          "site": "The Metropolitan Museum of Art",
-          "url": "https://www.metmuseum.org/essays/thomas-chippendales-gentleman-and-cabinet-makers-director"
-        }
-      ]
+      "explain": "Every part of the klismos balances comfort, stability and lightness."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["neoclassical-revival"],
+      "statement": "Revival klismos chairs were sometimes painted in black and terracotta like Greek vases.",
+      "answer": true,
+      "explain": "Painted friezes copied scenes from Greek vases."
     }
   ]
 }

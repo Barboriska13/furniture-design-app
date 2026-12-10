@@ -1,0 +1,29 @@
+{
+  "id": "s01",
+  "number": 1,
+  "title": "Furniture Design",
+  "units": [
+    { "id": "s01-u01", "number": 1, "title": "Anatomy of Furniture", "lessons": [] },
+    { "id": "s01-u02", "number": 2, "title": "Ergonomics of Sitting", "lessons": [] },
+    { "id": "s01-u03", "number": 3, "title": "Materials & Manufacturing", "lessons": [] },
+    {
+      "id": "s01-u04",
+      "number": 4,
+      "title": "Chairs I: Antiquity to 1800",
+      "folder": "unit-04-chairs-antiquity-to-1800",
+      "lessons": [
+        "lesson-01-egyptian-seating",
+        "lesson-02-klismos",
+        "lesson-03-medieval-chairs",
+        "lesson-04-windsor",
+        "lesson-05-chippendale",
+        "lesson-06-checkpoint"
+      ]
+    },
+    { "id": "s01-u05", "number": 5, "title": "Chairs II: The Industrial Age", "lessons": [] },
+    { "id": "s01-u06", "number": 6, "title": "Chairs III: Modernism", "lessons": [] },
+    { "id": "s01-u07", "number": 7, "title": "Chairs IV: Mid-Century", "lessons": [] },
+    { "id": "s01-u08", "number": 8, "title": "Chairs V: Contemporary", "lessons": [] },
+    { "id": "s01-u09", "number": 9, "title": "Checkpoint: Design a Chair", "lessons": [] }
+  ]
+}
