@@ -21,7 +21,7 @@ The full curriculum spec lives in the Claude doc
 
 ## Get the app
 
-- **Android:** open the repository's **Actions** tab → latest "Android APK" run → download `furniture-design-apk`, unzip and install the `.apk` on the phone (allow installs from unknown sources). Tagged versions also attach the APK to **Releases**.
+- **Android:** [download the newest APK](https://github.com/Barboriska13/furniture-design-app/releases/latest/download/furniture-design.apk) and open it on the phone (allow installs from unknown sources). Every version is listed under **Releases**.
 - **Web:** https://barboriska13.github.io/furniture-design-app/ (after Pages is switched on: Settings → Pages → Source: GitHub Actions).
 
 Progress (XP, streak, finished lessons, apartment) is saved on the device.
