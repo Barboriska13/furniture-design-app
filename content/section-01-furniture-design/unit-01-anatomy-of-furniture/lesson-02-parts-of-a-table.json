@@ -1,0 +1,97 @@
+{
+  "id": "s01-u01-l02",
+  "title": "Parts of a table",
+  "reward": { "id": "table-apron", "name": "Dining table" },
+  "concepts": ["table-apron", "trestle-table", "pedestal-table"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "table-apron",
+      "title": "Leg and apron",
+      "body": "The most common table is a top resting on a frame: four legs joined by an apron, a set of rails just under the top. The apron holds the legs square and stiffens the top.",
+      "image": "table-apron",
+      "labels": ["Top", "Apron", "Leg"],
+      "tags": ["Frame construction"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Table (furniture)", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Table_(furniture)" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "trestle-table",
+      "title": "The trestle table",
+      "body": "Instead of four legs, a trestle table stands on two trestles, one at each end, joined by a long stretcher. It is one of the oldest table types and can often be taken apart.",
+      "image": "table-trestle",
+      "labels": ["Trestle", "Stretcher"],
+      "tags": ["Medieval", "Knock-down"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Trestle table", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Trestle_table" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "pedestal-table",
+      "title": "The pedestal table",
+      "body": "A pedestal table rests on a single central column that spreads into feet. With no legs at the corners, everyone around a round pedestal table has room for their knees.",
+      "image": "table-pedestal",
+      "labels": ["Pedestal", "Feet"],
+      "tags": ["Round tables"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Table (furniture)", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Table_(furniture)" }
+      ]
+    }
+  ],
+  "practice": [
+    { "type": "label", "concepts": ["table-apron"], "prompt": "Tap the apron", "drawing": "table-apron", "answer": "apron", "explain": "The apron is the rail just under the top that joins the legs." },
+    {
+      "type": "choice",
+      "concepts": ["trestle-table"],
+      "prompt": "Which drawing shows a trestle table?",
+      "imageOptions": true,
+      "options": ["table-apron", "table-trestle", "table-pedestal", "cabinet"],
+      "labels": ["Leg-and-apron table", "Trestle table", "Pedestal table", "Cabinet"],
+      "answer": 1,
+      "explain": "Two end supports joined by a long stretcher."
+    },
+    {
+      "type": "choice",
+      "concepts": ["pedestal-table"],
+      "prompt": "Why is a round pedestal table good for seating many people?",
+      "options": ["No corner legs get in the way of knees", "It is always lighter", "It never wobbles", "It can be folded flat"],
+      "answer": 0,
+      "explain": "A single central column leaves the edge free."
+    },
+    { "type": "label", "concepts": ["trestle-table"], "prompt": "Tap the stretcher", "drawing": "table-trestle", "answer": "stretcher", "explain": "The long stretcher ties the two trestles together." },
+    {
+      "type": "match",
+      "concepts": ["table-apron", "trestle-table", "pedestal-table"],
+      "prompt": "Match each table type to its support",
+      "pairs": [
+        ["Leg-and-apron table", "Four legs joined by rails under the top"],
+        ["Trestle table", "Two end supports and a long stretcher"],
+        ["Pedestal table", "One central column with feet"]
+      ],
+      "explain": "Three ways of carrying a top to the floor."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["table-apron"],
+      "statement": "The apron helps keep a table's legs square to each other.",
+      "answer": true,
+      "explain": "Joined to every leg, the apron forms a rigid frame."
+    },
+    {
+      "type": "choice",
+      "concepts": ["pedestal-table"],
+      "prompt": "Which drawing shows a pedestal table?",
+      "imageOptions": true,
+      "options": ["table-trestle", "side-chair", "table-apron", "table-pedestal"],
+      "labels": ["Trestle table", "Side chair", "Leg-and-apron table", "Pedestal table"],
+      "answer": 3,
+      "explain": "One central column spreading into feet."
+    }
+  ]
+}

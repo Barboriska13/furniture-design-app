@@ -1,9 +1,10 @@
 import { allLessons } from '../content';
-import { CHAIR_NAMES, Chair } from '../Chair';
+import { Chair } from '../Chair';
 import { liveStreak, resetProgress, useProgress } from '../store';
 import { Header } from './PathScreen';
 
-const ROOM_CHAIRS = ['egypt', 'klismos', 'throne', 'windsor', 'chippendale'];
+// Every reward in course order: the apartment fills up as lessons are finished.
+const ROOM_ITEMS = allLessons.flatMap((l) => (l.reward ? [l.reward] : []));
 
 export function CompleteScreen({
   title,
@@ -57,13 +58,13 @@ export function CompleteScreen({
 
 export function ApartmentScreen() {
   const p = useProgress();
-  const owned = ROOM_CHAIRS.filter((c) => p.rewards.includes(c));
+  const owned = ROOM_ITEMS.filter((r) => p.rewards.includes(r.id)).map((r) => r.id);
   return (
     <div className="screen">
       <Header />
       <div className="scroll pad">
         <h1 className="h-card">Your apartment</h1>
-        <p className="muted">Every lesson you finish adds a chair to your room.</p>
+        <p className="muted">Finished lessons add furniture to your room.</p>
         <div className="room" aria-label={`Room with ${owned.length} chairs`}>
           <div className="room-window" />
           <div className="room-floor" />
@@ -76,12 +77,12 @@ export function ApartmentScreen() {
           </div>
         </div>
         <div className="grid2">
-          {ROOM_CHAIRS.map((c) => {
-            const has = p.rewards.includes(c);
+          {ROOM_ITEMS.map((r) => {
+            const has = p.rewards.includes(r.id);
             return (
-              <div key={c} className={has ? 'card collect' : 'card collect collect-locked'}>
-                <Chair id={c} size={56} color={has ? 'var(--ink)' : '#CFCAC0'} />
-                <span className="small">{has ? CHAIR_NAMES[c] : 'Locked'}</span>
+              <div key={r.id} className={has ? 'card collect' : 'card collect collect-locked'}>
+                <Chair id={r.id} size={56} color={has ? 'var(--ink)' : '#CFCAC0'} />
+                <span className="small">{has ? r.name : 'Locked'}</span>
               </div>
             );
           })}

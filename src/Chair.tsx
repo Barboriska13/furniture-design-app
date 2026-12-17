@@ -1,19 +1,13 @@
-// Original line drawings of each chair, side or front view, on a 120 x 120 grid.
-const PATHS: Record<string, string[]> = {
-  egypt: ['M28 58Q60 70 92 58', 'M34 62L86 104M86 62L34 104', 'M26 104h20M74 104h20'],
-  klismos: ['M34 70h52', 'M40 70Q30 95 18 112', 'M80 70Q92 95 104 112', 'M82 70Q86 46 94 30', 'M88 27Q102 30 108 42'],
-  throne: ['M36 112V30M84 112V30', 'M30 32L60 8L90 32', 'M36 50H24V70M84 50H96V70', 'M24 70H96', 'M30 70V112H90V70', 'M44 86h32v18H44z'],
-  windsor: ['M30 70h60', 'M38 72L28 110M82 72L92 110', 'M33 92h54', 'M34 70C34 18 86 18 86 70', 'M48 70V34M60 70V28M72 70V34'],
-  chippendale: ['M32 70h56', 'M36 72v38M84 72v38', 'M36 70V22M84 70V22', 'M33 22Q60 12 87 22', 'M54 68Q46 46 55 26M66 68Q74 46 65 26'],
-};
+import drawings from './drawings.json';
 
-export const CHAIR_NAMES: Record<string, string> = {
-  egypt: 'Egyptian folding stool',
-  klismos: 'Greek klismos',
-  throne: 'Gothic throne chair',
-  windsor: 'Windsor chair',
-  chippendale: 'Chippendale chair',
-};
+// Original line drawings on a 120 x 120 grid. Each drawing is split into named parts,
+// so "label the part" exercises can make each part tappable.
+type Drawing = { name: string; parts: Record<string, string[]>; labels?: Record<string, string> };
+export const DRAWINGS = drawings as Record<string, Drawing>;
+
+export const CHAIR_NAMES: Record<string, string> = Object.fromEntries(
+  Object.entries(DRAWINGS).map(([id, d]) => [id, d.name]),
+);
 
 export function Chair({
   id,
@@ -28,7 +22,10 @@ export function Chair({
   stroke?: number;
   label?: string;
 }) {
-  const paths = PATHS[id] || PATHS.klismos;
+  const d = DRAWINGS[id] || DRAWINGS.klismos;
+  const paths = Object.values(d.parts).flat();
+  // Detailed drawings (anatomy, tables, joints) use a finer line than the simple chair icons.
+  const sw = id.includes('-') ? stroke * 0.6 : stroke;
   return (
     <svg
       width={size}
@@ -36,16 +33,68 @@ export function Chair({
       viewBox="0 0 120 120"
       fill="none"
       stroke={color}
-      strokeWidth={stroke}
+      strokeWidth={sw}
       strokeLinecap="round"
       strokeLinejoin="round"
       role={label ? 'img' : undefined}
       aria-label={label}
       aria-hidden={label ? undefined : true}
     >
-      {paths.map((d) => (
-        <path key={d} d={d} />
+      {paths.map((p) => (
+        <path key={p} d={p} />
       ))}
+    </svg>
+  );
+}
+
+/** A drawing whose parts can be tapped. `colors` overrides the colour of single parts.
+ * Parts listed later in drawings.json sit on top, so small parts must come after the large ones around them. */
+export function TappableDrawing({
+  id,
+  size = 240,
+  colors = {},
+  disabled,
+  onPick,
+}: {
+  id: string;
+  size?: number;
+  colors?: Record<string, string>;
+  disabled?: boolean;
+  onPick: (part: string) => void;
+}) {
+  const d = DRAWINGS[id];
+  return (
+    <svg width={size} height={size} viewBox="0 0 120 120" fill="none" strokeLinecap="round" strokeLinejoin="round" role="group" aria-label={d.name}>
+      {Object.entries(d.parts).map(([part, paths]) => {
+        const c = colors[part] ?? 'var(--ink)';
+        return (
+          <g
+            key={part}
+            role="button"
+            tabIndex={disabled ? -1 : 0}
+            aria-label={d.labels?.[part] ?? part}
+            onClick={() => !disabled && onPick(part)}
+            onKeyDown={(e) => {
+              if (!disabled && (e.key === 'Enter' || e.key === ' ')) onPick(part);
+            }}
+            style={{ cursor: disabled ? 'default' : 'pointer', outline: 'none' }}
+          >
+            {paths.map((p) => (
+              <path
+                key={`hit-${p}`}
+                d={p}
+                stroke="transparent"
+                strokeWidth={10}
+                fill={p.trim().endsWith('z') ? 'transparent' : 'none'}
+                pointerEvents={p.trim().endsWith('z') ? 'all' : 'stroke'}
+              />
+            ))}
+            {paths.map((p) => (
+              <path key={p} d={p} stroke={c} strokeWidth={c === 'var(--ink)' ? 2.5 : 4} />
+            ))}
+          </g>
+        );
+      })}
     </svg>
   );
 }

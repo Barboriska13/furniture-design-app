@@ -3,9 +3,35 @@
   "number": 1,
   "title": "Furniture Design",
   "units": [
-    { "id": "s01-u01", "number": 1, "title": "Anatomy of Furniture", "lessons": [] },
-    { "id": "s01-u02", "number": 2, "title": "Ergonomics of Sitting", "lessons": [] },
-    { "id": "s01-u03", "number": 3, "title": "Materials & Manufacturing", "lessons": [] },
+    {
+      "id": "s01-u01",
+      "number": 1,
+      "title": "Anatomy of Furniture",
+      "lessons": [
+        "lesson-01-parts-of-a-chair",
+        "lesson-02-parts-of-a-table",
+        "lesson-03-case-furniture",
+        "lesson-04-forces",
+        "lesson-05-stability",
+        "lesson-06-joinery-1",
+        "lesson-07-joinery-2",
+        "lesson-08-review",
+        "lesson-09-checkpoint"
+      ],
+      "folder": "unit-01-anatomy-of-furniture"
+    },
+    {
+      "id": "s01-u02",
+      "number": 2,
+      "title": "Ergonomics of Sitting",
+      "lessons": []
+    },
+    {
+      "id": "s01-u03",
+      "number": 3,
+      "title": "Materials & Manufacturing",
+      "lessons": []
+    },
     {
       "id": "s01-u04",
       "number": 4,
@@ -20,10 +46,35 @@
         "lesson-06-checkpoint"
       ]
     },
-    { "id": "s01-u05", "number": 5, "title": "Chairs II: The Industrial Age", "lessons": [] },
-    { "id": "s01-u06", "number": 6, "title": "Chairs III: Modernism", "lessons": [] },
-    { "id": "s01-u07", "number": 7, "title": "Chairs IV: Mid-Century", "lessons": [] },
-    { "id": "s01-u08", "number": 8, "title": "Chairs V: Contemporary", "lessons": [] },
-    { "id": "s01-u09", "number": 9, "title": "Checkpoint: Design a Chair", "lessons": [] }
+    {
+      "id": "s01-u05",
+      "number": 5,
+      "title": "Chairs II: The Industrial Age",
+      "lessons": []
+    },
+    {
+      "id": "s01-u06",
+      "number": 6,
+      "title": "Chairs III: Modernism",
+      "lessons": []
+    },
+    {
+      "id": "s01-u07",
+      "number": 7,
+      "title": "Chairs IV: Mid-Century",
+      "lessons": []
+    },
+    {
+      "id": "s01-u08",
+      "number": 8,
+      "title": "Chairs V: Contemporary",
+      "lessons": []
+    },
+    {
+      "id": "s01-u09",
+      "number": 9,
+      "title": "Checkpoint: Design a Chair",
+      "lessons": []
+    }
   ]
 }

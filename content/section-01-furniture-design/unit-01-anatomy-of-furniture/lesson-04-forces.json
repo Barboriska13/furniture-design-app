@@ -1,0 +1,96 @@
+{
+  "id": "s01-u01-l04",
+  "title": "Forces in furniture",
+  "reward": { "id": "table-trestle", "name": "Trestle table" },
+  "concepts": ["compression", "tension", "bending", "racking"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "compression",
+      "title": "Compression and tension",
+      "body": "When you sit, your weight pushes down through the legs: they are in compression, squeezed along their length. Parts being pulled, such as a stretcher holding splayed legs together, are in tension.",
+      "image": "forces",
+      "tags": ["Squeeze", "Pull"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Structural load", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Structural_load" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "bending",
+      "title": "Bending",
+      "body": "A load across a span makes it bend: a long bookshelf sags in the middle, a seat flexes under you. The longer the span and the thinner the board, the more it bends, so long shelves need thicker boards or a support in the middle.",
+      "image": "cabinet",
+      "tags": ["Span", "Sag"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Structural load", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Structural_load" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "racking",
+      "title": "Racking",
+      "body": "Racking pushes a rectangular frame sideways until it leans into a parallelogram. Tipping back on a chair racks its frame. Racking is the most common cause of failure in frame joints, so chair and table joints are designed above all to resist it.",
+      "image": "side-chair",
+      "tags": ["Joints", "Failure"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Joinery shootout: 18 frame joints tested against racking", "site": "Fine Woodworking", "url": "https://www.finewoodworking.com/2009/01/01/joinery-shootout" }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "match",
+      "concepts": ["compression", "tension", "bending", "racking"],
+      "prompt": "Match each force to an everyday example",
+      "pairs": [
+        ["Compression", "Chair legs carrying your weight"],
+        ["Bending", "A long bookshelf sagging in the middle"],
+        ["Racking", "A chair frame leaning sideways when you tip back"],
+        ["Tension", "A stretcher holding splayed legs together"]
+      ],
+      "explain": "Squeezed, bent, pushed out of square, pulled."
+    },
+    {
+      "type": "choice",
+      "concepts": ["racking"],
+      "prompt": "What is the most common cause of failure in frame joints?",
+      "options": ["Racking", "Compression", "Heat", "Moisture"],
+      "answer": 0,
+      "explain": "Sideways forces work joints loose over time."
+    },
+    {
+      "type": "choice",
+      "concepts": ["bending"],
+      "prompt": "A shelf sags in the middle. Which change helps most?",
+      "options": ["Add a support in the middle", "Paint it", "Make it longer", "Use thinner board"],
+      "answer": 0,
+      "explain": "A middle support halves the span."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["compression"],
+      "statement": "When you sit on a chair, its legs are in tension.",
+      "answer": false,
+      "explain": "They are squeezed: compression."
+    },
+    {
+      "type": "choice",
+      "concepts": ["racking"],
+      "prompt": "What shape does a racked rectangular frame lean into?",
+      "options": ["A parallelogram", "A circle", "A triangle", "A trapezoid with a curved top"],
+      "answer": 0,
+      "explain": "The corners stop being right angles."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["bending"],
+      "statement": "A longer shelf of the same board bends more under the same load.",
+      "answer": true,
+      "explain": "Longer span, more sag."
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "egypt": {
+    "name": "Egyptian folding stool",
+    "parts": {
+      "all": [
+        "M28 58Q60 70 92 58",
+        "M34 62L86 104M86 62L34 104",
+        "M26 104h20M74 104h20"
+      ]
+    }
+  },
+  "klismos": {
+    "name": "Greek klismos",
+    "parts": {
+      "all": [
+        "M34 70h52",
+        "M40 70Q30 95 18 112",
+        "M80 70Q92 95 104 112",
+        "M82 70Q86 46 94 30",
+        "M88 27Q102 30 108 42"
+      ]
+    }
+  },
+  "throne": {
+    "name": "Gothic throne chair",
+    "parts": {
+      "all": [
+        "M36 112V30M84 112V30",
+        "M30 32L60 8L90 32",
+        "M36 50H24V70M84 50H96V70",
+        "M24 70H96",
+        "M30 70V112H90V70",
+        "M44 86h32v18H44z"
+      ]
+    }
+  },
+  "windsor": {
+    "name": "Windsor chair",
+    "parts": {
+      "all": [
+        "M30 70h60",
+        "M38 72L28 110M82 72L92 110",
+        "M33 92h54",
+        "M34 70C34 18 86 18 86 70",
+        "M48 70V34M60 70V28M72 70V34"
+      ]
+    }
+  },
+  "chippendale": {
+    "name": "Chippendale chair",
+    "parts": {
+      "all": [
+        "M32 70h56",
+        "M36 72v38M84 72v38",
+        "M36 70V22M84 70V22",
+        "M33 22Q60 12 87 22",
+        "M54 68Q46 46 55 26M66 68Q74 46 65 26"
+      ]
+    }
+  },
+  "side-chair": {
+    "name": "Side chair",
+    "parts": {
+      "stile": [
+        "M38 22V112",
+        "M82 22V112"
+      ],
+      "seat": [
+        "M20 64H100V70H20z"
+      ],
+      "seat-rail": [
+        "M22 70H98V80H22z"
+      ],
+      "front-leg": [
+        "M24 80V112",
+        "M96 80V112"
+      ],
+      "stretcher": [
+        "M24 98H96"
+      ],
+      "splat": [
+        "M56 64Q50 44 57 22H63Q70 44 64 64z"
+      ],
+      "crest-rail": [
+        "M38 14H82V22H38z"
+      ]
+    },
+    "labels": {
+      "crest-rail": "Crest rail",
+      "stile": "Stile",
+      "splat": "Splat",
+      "seat": "Seat",
+      "seat-rail": "Seat rail",
+      "front-leg": "Front leg",
+      "stretcher": "Stretcher"
+    }
+  },
+  "table-apron": {
+    "name": "Leg-and-apron table",
+    "parts": {
+      "top": [
+        "M8 36H112V44H8z"
+      ],
+      "apron": [
+        "M18 44H102V56H18z"
+      ],
+      "leg": [
+        "M18 56V108H26V56",
+        "M94 56V108H102V56"
+      ]
+    },
+    "labels": {
+      "top": "Top",
+      "apron": "Apron",
+      "leg": "Leg"
+    }
+  },
+  "table-trestle": {
+    "name": "Trestle table",
+    "parts": {
+      "top": [
+        "M8 36H112V44H8z"
+      ],
+      "trestle": [
+        "M28 44V104",
+        "M92 44V104",
+        "M14 104H42",
+        "M78 104H106",
+        "M18 48H38",
+        "M82 48H102"
+      ],
+      "stretcher": [
+        "M28 76H92"
+      ]
+    },
+    "labels": {
+      "top": "Top",
+      "trestle": "Trestle",
+      "stretcher": "Stretcher"
+    }
+  },
+  "table-pedestal": {
+    "name": "Pedestal table",
+    "parts": {
+      "top": [
+        "M14 36H106V44H14z"
+      ],
+      "pedestal": [
+        "M54 44H66V90H54z"
+      ],
+      "foot": [
+        "M54 90Q40 96 28 108",
+        "M66 90Q80 96 92 108",
+        "M60 90V108"
+      ]
+    },
+    "labels": {
+      "top": "Top",
+      "pedestal": "Pedestal",
+      "foot": "Feet"
+    }
+  },
+  "cabinet": {
+    "name": "Cabinet",
+    "parts": {
+      "carcass": [
+        "M14 8H106V98H14z"
+      ],
+      "plinth": [
+        "M20 98H100V112H20z"
+      ],
+      "face-frame": [
+        "M22 16H98V90H22z"
+      ],
+      "door": [
+        "M30 44H58V84H30z",
+        "M62 44H90V84H62z",
+        "M54 62V66",
+        "M66 62V66"
+      ],
+      "drawer": [
+        "M30 24H90V38H30z",
+        "M56 31H64"
+      ]
+    },
+    "labels": {
+      "carcass": "Carcass",
+      "face-frame": "Face frame",
+      "drawer": "Drawer",
+      "door": "Door",
+      "plinth": "Plinth"
+    }
+  },
+  "joint-butt": {
+    "name": "Butt joint",
+    "parts": {
+      "all": [
+        "M20 30H50V100H20z",
+        "M50 70H104V100H50z"
+      ]
+    }
+  },
+  "joint-dowel": {
+    "name": "Dowel joint",
+    "parts": {
+      "all": [
+        "M14 30H44V100H14z",
+        "M60 70H108V100H60z",
+        "M36 78H70",
+        "M36 92H70"
+      ]
+    }
+  },
+  "joint-mortise": {
+    "name": "Mortise and tenon",
+    "parts": {
+      "mortise": [
+        "M14 20H44V108H14z",
+        "M24 58H34V82H24z"
+      ],
+      "tenon": [
+        "M70 56H110V84H70z",
+        "M56 62H70V78H56z"
+      ]
+    },
+    "labels": {
+      "mortise": "Mortise",
+      "tenon": "Tenon"
+    }
+  },
+  "joint-dovetail": {
+    "name": "Dovetail joint",
+    "parts": {
+      "all": [
+        "M14 70H22L16 40H44L38 70H52L46 40H74L68 70H82L76 40H104L98 70H106V100H14z"
+      ]
+    }
+  },
+  "joint-finger": {
+    "name": "Finger joint",
+    "parts": {
+      "all": [
+        "M14 70H22V40H38V70H52V40H68V70H82V40H98V70H106V100H14z"
+      ]
+    }
+  },
+  "joint-biscuit": {
+    "name": "Biscuit joint",
+    "parts": {
+      "all": [
+        "M10 40H56V90H10z",
+        "M64 40H110V90H64z",
+        "M46 65C46 56 74 56 74 65C74 74 46 74 46 65z"
+      ]
+    }
+  },
+  "joint-camlock": {
+    "name": "Cam lock",
+    "parts": {
+      "all": [
+        "M10 30H110V60H10z",
+        "M50 60V108H70V60",
+        "M60 45m-10 0a10 10 0 1 0 20 0a10 10 0 1 0 -20 0",
+        "M60 55V90",
+        "M56 45H64"
+      ]
+    }
+  },
+  "forces": {
+    "name": "Forces on a chair",
+    "parts": {
+      "all": [
+        "M30 70H90",
+        "M34 70V112M86 70V112",
+        "M86 70V20",
+        "M60 40V62",
+        "M54 56L60 64L66 56"
+      ]
+    }
+  },
+  "tipping": {
+    "name": "Tipping chair",
+    "parts": {
+      "all": [
+        "M40 64L88 76",
+        "M44 65L30 112",
+        "M84 75L84 112",
+        "M88 76L100 26",
+        "M10 112H112",
+        "M62 30V100",
+        "M58 94L62 102L66 94"
+      ]
+    }
+  }
+}

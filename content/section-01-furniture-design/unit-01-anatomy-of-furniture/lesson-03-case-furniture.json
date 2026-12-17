@@ -1,0 +1,92 @@
+{
+  "id": "s01-u01-l03",
+  "title": "Case furniture",
+  "reward": { "id": "cabinet", "name": "Cabinet" },
+  "concepts": ["carcass", "face-frame", "frameless", "drawer"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "carcass",
+      "title": "The carcass",
+      "body": "Cabinets, chests and wardrobes are case furniture: furniture built around a box. That box, made of sides, top, bottom and back, is called the carcass. A plinth or base lifts it off the floor.",
+      "image": "cabinet",
+      "labels": ["Carcass", "Plinth"],
+      "tags": ["Case furniture"],
+      "sources": [{ "book": "Furniture Design: An Introduction to Development, Materials and Manufacturing", "author": "Stuart Lawson", "page": "TODO" }],
+      "learn_more": [
+        { "title": "The language of furniture construction", "site": "Fine Woodworking", "url": "https://finewoodworking.com/2011/06/02/the-language-of-furniture-construction" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "face-frame",
+      "title": "Face frame",
+      "body": "In face-frame construction, a frame of solid-wood stiles and rails is fixed to the front of the carcass. Doors and drawers fit inside or over its openings. It is the traditional method and is still favoured in the United States.",
+      "image": "cabinet",
+      "labels": ["Face frame", "Door", "Drawer"],
+      "tags": ["Traditional", "Solid wood"],
+      "sources": [{ "book": "Furniture Design: An Introduction to Development, Materials and Manufacturing", "author": "Stuart Lawson", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Face frame", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Face_frame" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "frameless",
+      "title": "Frameless and the 32 mm system",
+      "body": "Frameless cabinets drop the front frame: doors hang straight on thicker carcass sides. The method spread in Europe after World War II as the 32 mm system, named after the spacing of the holes drilled for hinges, shelves and drawer runners.",
+      "image": "cabinet",
+      "tags": ["Europe", "After 1945", "Panels"],
+      "sources": [{ "book": "Furniture Design: An Introduction to Development, Materials and Manufacturing", "author": "Stuart Lawson", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Frameless construction", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Frameless_construction" }
+      ]
+    }
+  ],
+  "practice": [
+    { "type": "label", "concepts": ["face-frame"], "prompt": "Tap the face frame", "drawing": "cabinet", "answer": "face-frame", "explain": "The face frame is the frame of stiles and rails on the front of the carcass." },
+    { "type": "label", "concepts": ["carcass"], "prompt": "Tap the plinth", "drawing": "cabinet", "answer": "plinth", "explain": "The plinth is the base that lifts the carcass off the floor." },
+    {
+      "type": "choice",
+      "concepts": ["frameless"],
+      "prompt": "Where does the name of the 32 mm system come from?",
+      "options": ["The spacing of the drilled hardware holes", "The thickness of the doors", "The depth of a standard drawer", "The width of the face frame"],
+      "answer": 0,
+      "explain": "Holes for hinges, shelves and runners sit 32 mm apart."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["frameless"],
+      "statement": "Frameless cabinets have doors fixed to a frame of stiles and rails on the front.",
+      "answer": false,
+      "explain": "Frameless doors hang directly on the carcass sides."
+    },
+    {
+      "type": "match",
+      "concepts": ["carcass", "face-frame", "drawer"],
+      "prompt": "Match each part of a cabinet to its job",
+      "pairs": [
+        ["Carcass", "The box that forms the body"],
+        ["Plinth", "Lifts the body off the floor"],
+        ["Face frame", "Stiffens the front and frames the openings"]
+      ],
+      "explain": "Body, base and front frame."
+    },
+    {
+      "type": "choice",
+      "concepts": ["carcass"],
+      "prompt": "Which of these is case furniture?",
+      "options": ["A chest of drawers", "A stool", "A trestle table", "A Windsor chair"],
+      "answer": 0,
+      "explain": "A chest of drawers is built around a box, the carcass."
+    },
+    {
+      "type": "choice",
+      "concepts": ["face-frame", "frameless"],
+      "prompt": "Which construction is traditional in the United States?",
+      "options": ["Face frame", "Frameless", "Trestle", "Pedestal"],
+      "answer": 0,
+      "explain": "Face-frame cabinets are still favoured in the US; frameless dominates elsewhere."
+    }
+  ]
+}

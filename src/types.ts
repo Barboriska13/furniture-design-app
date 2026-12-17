@@ -32,12 +32,15 @@ export type TimelineEx = Base & {
   answer: string[];
 };
 
-export type Exercise = ChoiceEx | TrueFalseEx | MatchEx | TimelineEx;
+export type LabelEx = Base & { type: 'label'; prompt: string; drawing: string; answer: string };
+
+export type Exercise = ChoiceEx | TrueFalseEx | MatchEx | TimelineEx | LabelEx;
 
 export type Lesson = {
   id: string;
   title: string;
   checkpoint?: boolean;
+  review?: boolean;
   reward: { id: string; name: string } | null;
   concepts: string[];
   learn: ConceptCard[];

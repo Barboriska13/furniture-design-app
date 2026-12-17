@@ -1,0 +1,97 @@
+{
+  "id": "s01-u01-l05",
+  "title": "Stability",
+  "reward": { "id": "table-pedestal", "name": "Pedestal table" },
+  "concepts": ["footprint", "centre-of-gravity", "splay", "anti-tip"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "footprint",
+      "title": "Footprint and centre of gravity",
+      "body": "A piece of furniture stays upright as long as its centre of gravity sits above its footprint, the area enclosed by its feet. When the combined centre of gravity moves past the edge of the footprint, it tips over.",
+      "image": "tipping",
+      "tags": ["Balance"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Center of mass", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Center_of_mass" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "splay",
+      "title": "Splayed legs",
+      "body": "Legs that angle outward, called splayed legs, widen the footprint without making the seat bigger. The Greek klismos and the Windsor chair both use splay to stay stable while staying light.",
+      "image": "windsor",
+      "tags": ["Klismos", "Windsor"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Windsor chair", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Windsor_chair" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "anti-tip",
+      "title": "Tall and narrow pieces",
+      "body": "A tall bookcase or chest has a high centre of gravity and a small footprint. Opening heavy drawers or climbing on it moves the weight forward, so tall pieces are fixed to the wall with anti-tip fittings.",
+      "image": "cabinet",
+      "tags": ["Safety"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Center of mass", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Center_of_mass" }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "choice",
+      "concepts": ["footprint"],
+      "prompt": "When does a chair tip over?",
+      "options": ["When the centre of gravity moves outside the footprint", "When it carries more than 100 kg", "When the seat is too high", "When the legs are too thick"],
+      "answer": 0,
+      "explain": "Balance depends on where the weight sits, not only on how much there is."
+    },
+    {
+      "type": "choice",
+      "concepts": ["splay"],
+      "prompt": "What do splayed legs do?",
+      "options": ["Widen the footprint without enlarging the seat", "Make the chair heavier", "Hide the joints", "Let the chair fold"],
+      "answer": 0,
+      "explain": "Feet further apart, same seat."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["anti-tip"],
+      "statement": "Opening several heavy top drawers of a tall chest moves its centre of gravity forward.",
+      "answer": true,
+      "explain": "That is why tall pieces are fixed to the wall."
+    },
+    {
+      "type": "choice",
+      "concepts": ["splay"],
+      "prompt": "Which chair uses splayed legs?",
+      "imageOptions": true,
+      "options": ["throne", "klismos", "cabinet", "table-apron"],
+      "labels": ["Gothic throne chair", "Greek klismos", "Cabinet", "Leg-and-apron table"],
+      "answer": 1,
+      "explain": "The klismos's sabre legs splay front and back."
+    },
+    {
+      "type": "match",
+      "concepts": ["footprint", "anti-tip", "splay"],
+      "prompt": "Match each design choice to how it improves stability",
+      "pairs": [
+        ["Splayed legs", "Widen the footprint"],
+        ["Wall fixing on a bookcase", "Stops it tipping forward"],
+        ["Heavy items on the bottom shelf", "Lower the centre of gravity"]
+      ],
+      "explain": "Wider base, lower weight, or an anchor."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["footprint"],
+      "statement": "Leaning back on a chair moves the combined centre of gravity towards the back legs.",
+      "answer": true,
+      "explain": "Lean far enough and it passes them: the chair tips."
+    }
+  ]
+}

@@ -2,7 +2,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const CHAIRS = new Set(['egypt', 'klismos', 'throne', 'windsor', 'chippendale']);
+const DRAWINGS = JSON.parse(fs.readFileSync('src/drawings.json', 'utf8'));
+const CHAIRS = new Set(Object.keys(DRAWINGS));
 const root = 'content/section-01-furniture-design';
 const meta = JSON.parse(fs.readFileSync(path.join(root, 'section.json'), 'utf8'));
 let errors = 0;
@@ -34,7 +35,18 @@ for (const u of meta.units) {
         const ids = ex.items.map((it) => it.id).sort().join();
         if ([...ex.answer].sort().join() !== ids) fail(w, 'answer must list every item once');
         ex.items.forEach((it) => CHAIRS.has(it.id) || fail(w, `unknown image ${it.id}`));
+      } else if (ex.type === 'label') {
+        const d = DRAWINGS[ex.drawing];
+        if (!d) fail(w, `unknown drawing ${ex.drawing}`);
+        else if (!d.parts[ex.answer]) fail(w, `drawing ${ex.drawing} has no part ${ex.answer}`);
       } else fail(w, `unknown type ${ex.type}`);
+      if (ex.type === 'match') {
+        const nums = (col) => ex.pairs.filter((p) => /^\d/.test(p[col])).length;
+        [0, 1].forEach((col) => {
+          const n = nums(col);
+          if (n > 0 && n < ex.pairs.length) fail(w, 'a match column mixes numbers with words, so the pairs give themselves away');
+        });
+      }
     });
     console.log(`✓ ${where}: ${l.learn.length} cards, ${l.practice.length} exercises`);
   }

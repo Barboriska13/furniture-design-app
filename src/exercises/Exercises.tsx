@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { ChoiceEx, Exercise, MatchEx, TimelineEx, TrueFalseEx } from '../types';
-import { Chair } from '../Chair';
+import type { ChoiceEx, Exercise, LabelEx, MatchEx, TimelineEx, TrueFalseEx } from '../types';
+import { Chair, DRAWINGS, TappableDrawing } from '../Chair';
 
 export type AnswerState = { ready: boolean; correct: boolean };
 type Props<T> = { ex: T; checked: boolean; onState: (s: AnswerState) => void };
@@ -20,7 +20,7 @@ export function promptOf(ex: Exercise): string {
 }
 
 export function kindOf(ex: Exercise): string {
-  return { choice: 'CHOOSE', true_false: 'TRUE OR FALSE', match: 'MATCH', timeline: 'TIMELINE' }[ex.type];
+  return { choice: 'CHOOSE', true_false: 'TRUE OR FALSE', match: 'MATCH', timeline: 'TIMELINE', label: 'LABEL THE PART' }[ex.type];
 }
 
 export function ExerciseView({ ex, checked, onState }: Props<Exercise>) {
@@ -33,6 +33,8 @@ export function ExerciseView({ ex, checked, onState }: Props<Exercise>) {
       return <Match ex={ex} checked={checked} onState={onState} />;
     case 'timeline':
       return <Timeline ex={ex} checked={checked} onState={onState} />;
+    case 'label':
+      return <Label ex={ex} checked={checked} onState={onState} />;
   }
 }
 
@@ -193,6 +195,25 @@ function Timeline({ ex, checked, onState }: Props<TimelineEx>) {
               <span>{it.name}</span>
             </button>
           ))}
+      </div>
+    </div>
+  );
+}
+
+function Label({ ex, checked, onState }: Props<LabelEx>) {
+  const [sel, setSel] = useState<string | null>(null);
+  useEffect(() => onState({ ready: sel !== null, correct: sel === ex.answer }), [sel, ex, onState]);
+  const names = DRAWINGS[ex.drawing]?.labels ?? {};
+  const colors: Record<string, string> = {};
+  if (sel) colors[sel] = checked && sel !== ex.answer ? 'var(--red)' : 'var(--cobalt)';
+  if (checked) colors[ex.answer] = 'var(--cobalt)';
+  return (
+    <div className="stack">
+      <div className="figure figure-tall">
+        <TappableDrawing id={ex.drawing} size={260} colors={colors} disabled={checked} onPick={setSel} />
+      </div>
+      <div className="label-hint" aria-live="polite">
+        {sel ? (checked ? names[sel] ?? sel : 'Selected. Tap Check, or tap another part.') : 'Tap a part of the drawing.'}
       </div>
     </div>
   );

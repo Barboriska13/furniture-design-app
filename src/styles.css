@@ -179,3 +179,5 @@ a { color: var(--cobalt); }
   .app, .screen { border-left: 1px solid var(--line); border-right: 1px solid var(--line); }
 }
 .opt-center { text-align: center; font-weight: 600; }
+.figure-tall { height: 280px; }
+.label-hint { text-align: center; font-size: 14px; color: var(--muted); min-height: 20px; }

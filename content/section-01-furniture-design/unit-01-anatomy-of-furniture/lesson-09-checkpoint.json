@@ -1,0 +1,149 @@
+{
+  "id": "s01-u01-l09",
+  "title": "Unit checkpoint",
+  "checkpoint": true,
+  "reward": null,
+  "concepts": [],
+  "learn": [],
+  "practice": [
+    {
+      "type": "label",
+      "concepts": [
+        "crest-rail"
+      ],
+      "prompt": "Tap the crest rail",
+      "drawing": "side-chair",
+      "answer": "crest-rail",
+      "explain": "Across the top of the back."
+    },
+    {
+      "type": "label",
+      "concepts": [
+        "face-frame"
+      ],
+      "prompt": "Tap a door",
+      "drawing": "cabinet",
+      "answer": "door",
+      "explain": "Two doors sit below the drawer."
+    },
+    {
+      "type": "match",
+      "concepts": [
+        "mortise-and-tenon",
+        "dovetail",
+        "dowel-joint",
+        "knock-down"
+      ],
+      "prompt": "Match each joint to how it holds",
+      "pairs": [
+        [
+          "Mortise and tenon",
+          "A tongue fits into a hole"
+        ],
+        [
+          "Dovetail",
+          "Fan-shaped tails lock with pins"
+        ],
+        [
+          "Dowel joint",
+          "Round pins in matching holes"
+        ],
+        [
+          "Cam lock",
+          "A turning cam grips a bolt"
+        ]
+      ],
+      "explain": "Four ways to hold two pieces together."
+    },
+    {
+      "type": "choice",
+      "concepts": [
+        "racking"
+      ],
+      "prompt": "You tip back on a chair. Which force works its joints loose?",
+      "options": [
+        "Racking",
+        "Compression",
+        "Tension in the seat",
+        "Bending of the crest rail"
+      ],
+      "answer": 0,
+      "explain": "The frame is pushed out of square."
+    },
+    {
+      "type": "choice",
+      "concepts": [
+        "footprint"
+      ],
+      "prompt": "A tall bookcase tips forward when its top shelves are full. What is the best fix?",
+      "options": [
+        "Fix it to the wall and move heavy items down",
+        "Make it taller",
+        "Remove the plinth",
+        "Use thinner shelves"
+      ],
+      "answer": 0,
+      "explain": "Anchor it and lower the centre of gravity."
+    },
+    {
+      "type": "match",
+      "concepts": [
+        "carcass",
+        "table-apron",
+        "stile",
+        "splat"
+      ],
+      "prompt": "Match each term to its meaning",
+      "pairs": [
+        [
+          "Carcass",
+          "The box body of a cabinet"
+        ],
+        [
+          "Apron",
+          "Rails just under a table top"
+        ],
+        [
+          "Splat",
+          "Central upright board of a chair back"
+        ],
+        [
+          "Trestle",
+          "End support of a long table"
+        ]
+      ],
+      "explain": "Vocabulary for case pieces, tables and chairs."
+    },
+    {
+      "type": "true_false",
+      "concepts": [
+        "frameless"
+      ],
+      "statement": "The 32 mm system is named after the spacing of the holes drilled for hardware.",
+      "answer": true,
+      "explain": "Hinges, shelf pins and runners all sit on a 32 mm grid."
+    },
+    {
+      "type": "choice",
+      "concepts": [
+        "biscuit"
+      ],
+      "prompt": "Which drawing shows a biscuit joint?",
+      "imageOptions": true,
+      "options": [
+        "joint-dovetail",
+        "joint-biscuit",
+        "joint-camlock",
+        "joint-dowel"
+      ],
+      "labels": [
+        "Dovetail joint",
+        "Biscuit joint",
+        "Cam lock",
+        "Dowel joint"
+      ],
+      "answer": 1,
+      "explain": "An oval wafer spans the slots in both pieces."
+    }
+  ]
+}

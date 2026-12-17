@@ -1,0 +1,111 @@
+{
+  "id": "s01-u01-l07",
+  "title": "Joinery II: boxes and flat-pack",
+  "reward": null,
+  "concepts": ["dovetail", "finger-joint", "biscuit", "knock-down"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "dovetail",
+      "title": "The dovetail",
+      "body": "Fan-shaped tails on one board interlock with pins on the other. Once glued, the joint cannot be pulled apart in one direction, which is why dovetails join the front of a drawer to its sides: every pull on the handle tightens it.",
+      "image": "joint-dovetail",
+      "tags": ["Drawers", "Interlocking"],
+      "sources": [{ "book": "Building Construction Illustrated", "author": "Francis D.K. Ching", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Dovetail joint", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dovetail_joint" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "finger-joint",
+      "title": "The finger or box joint",
+      "body": "Square fingers on two boards interlock at a corner. It is easier to cut than a dovetail and offers lots of glue surface, but does not lock mechanically, so it relies on the glue.",
+      "image": "joint-finger",
+      "tags": ["Boxes", "Corners"],
+      "sources": [{ "book": "Building Construction Illustrated", "author": "Francis D.K. Ching", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Finger joint", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Finger_joint" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "biscuit",
+      "title": "The biscuit joint",
+      "body": "A biscuit is a thin oval wafer of compressed wood glued into matching slots cut in both pieces. The glue makes it swell tight. Biscuits are used mainly to align panels and edges.",
+      "image": "joint-biscuit",
+      "tags": ["Alignment", "Panels"],
+      "sources": [{ "book": "Building Construction Illustrated", "author": "Francis D.K. Ching", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Biscuit joiner", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Biscuit_joiner" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "knock-down",
+      "title": "Knock-down fittings",
+      "body": "Flat-pack furniture uses metal fittings instead of glue so it can be assembled at home and taken apart again. In a cam lock, a bolt in one panel is gripped by a round cam in the other when you turn it with a screwdriver.",
+      "image": "joint-camlock",
+      "tags": ["Flat-pack", "No glue"],
+      "sources": [{ "book": "Furniture Design: An Introduction to Development, Materials and Manufacturing", "author": "Stuart Lawson", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Furniture screw: knock-down fasteners and cam locks", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Furniture_screw" }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "type": "choice",
+      "concepts": ["dovetail"],
+      "prompt": "Why are dovetails used to join a drawer front to its sides?",
+      "options": ["Pulling the handle tightens the joint", "They need no glue at all", "They are the fastest joint to cut", "They hide the drawer runners"],
+      "answer": 0,
+      "explain": "The tails lock against the direction of the pull."
+    },
+    {
+      "type": "choice",
+      "concepts": ["dovetail", "finger-joint"],
+      "prompt": "Which drawing shows a dovetail?",
+      "imageOptions": true,
+      "options": ["joint-finger", "joint-dovetail", "joint-biscuit", "joint-butt"],
+      "labels": ["Finger joint", "Dovetail joint", "Biscuit joint", "Butt joint"],
+      "answer": 1,
+      "explain": "Fan-shaped tails, wider at the end."
+    },
+    {
+      "type": "match",
+      "concepts": ["dovetail", "finger-joint", "biscuit", "knock-down"],
+      "prompt": "Match each joint to its typical use",
+      "pairs": [
+        ["Dovetail", "Drawer front to sides"],
+        ["Biscuit", "Lining up the edges of panels"],
+        ["Cam lock", "Flat-pack furniture assembled at home"],
+        ["Finger joint", "Corners of simple boxes"]
+      ],
+      "explain": "Each joint has the job it does best."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["finger-joint"],
+      "statement": "A finger joint locks mechanically, just like a dovetail.",
+      "answer": false,
+      "explain": "Its square fingers rely on glue."
+    },
+    {
+      "type": "choice",
+      "concepts": ["knock-down"],
+      "prompt": "What makes knock-down furniture different?",
+      "options": ["It can be assembled and taken apart again", "It is always made of solid oak", "It is carved from one block", "It cannot carry weight"],
+      "answer": 0,
+      "explain": "Metal fittings replace glue."
+    },
+    {
+      "type": "choice",
+      "concepts": ["biscuit"],
+      "prompt": "What makes a biscuit fit tightly in its slot?",
+      "options": ["The glue makes it swell", "It is hammered in", "It is screwed in", "It is heated"],
+      "answer": 0,
+      "explain": "Compressed wood takes up moisture from the glue and swells."
+    }
+  ]
+}

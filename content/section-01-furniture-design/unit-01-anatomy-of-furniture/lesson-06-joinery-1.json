@@ -1,0 +1,96 @@
+{
+  "id": "s01-u01-l06",
+  "title": "Joinery I: frames",
+  "reward": null,
+  "concepts": ["butt-joint", "dowel-joint", "mortise-and-tenon"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "butt-joint",
+      "title": "The butt joint",
+      "body": "The simplest joint: one piece simply butts against another and is glued, nailed or screwed. It is quick but weak, because glue holds poorly on end grain and there is nothing to lock the pieces together.",
+      "image": "joint-butt",
+      "tags": ["Simple", "Weak"],
+      "sources": [{ "book": "Building Construction Illustrated", "author": "Francis D.K. Ching", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Butt joint", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Butt_joint" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "dowel-joint",
+      "title": "The dowel joint",
+      "body": "Round wooden pins, called dowels, are glued into matching holes in both pieces. Dowels align the parts and add glue surface. They are common in factory-made furniture because the holes are easy to drill by machine.",
+      "image": "joint-dowel",
+      "tags": ["Pins", "Machine-made"],
+      "sources": [{ "book": "Building Construction Illustrated", "author": "Francis D.K. Ching", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Dowel", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Dowel" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "mortise-and-tenon",
+      "title": "Mortise and tenon",
+      "body": "A tenon, a tongue cut on the end of one piece, fits snugly into a mortise, a hole cut in the other. Used for thousands of years, it is the classic joint for chairs, tables and doors because it resists racking well.",
+      "image": "joint-mortise",
+      "labels": ["Mortise", "Tenon"],
+      "tags": ["Ancient", "Frames"],
+      "sources": [{ "book": "Building Construction Illustrated", "author": "Francis D.K. Ching", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Mortise and tenon", "site": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Mortise_and_tenon" },
+        { "title": "The mighty mortise-and-tenon", "site": "Fine Woodworking", "url": "https://www.finewoodworking.com/2020/05/15/the-mighty-mortise-and-tenon" }
+      ]
+    }
+  ],
+  "practice": [
+    { "type": "label", "concepts": ["mortise-and-tenon"], "prompt": "Tap the tenon", "drawing": "joint-mortise", "answer": "tenon", "explain": "The tenon is the tongue on the end of the rail." },
+    { "type": "label", "concepts": ["mortise-and-tenon"], "prompt": "Tap the piece with the mortise", "drawing": "joint-mortise", "answer": "mortise", "explain": "The mortise is the hole that receives the tenon." },
+    {
+      "type": "choice",
+      "concepts": ["butt-joint"],
+      "prompt": "Why is a plain butt joint weak?",
+      "options": ["Glue holds poorly on end grain and nothing interlocks", "The wood is always too thin", "It can only be used with metal", "It cannot be glued at all"],
+      "answer": 0,
+      "explain": "End grain soaks up glue, and the pieces just touch."
+    },
+    {
+      "type": "choice",
+      "concepts": ["mortise-and-tenon"],
+      "prompt": "Which joint is the classic choice for joining chair legs to rails?",
+      "imageOptions": true,
+      "options": ["joint-butt", "joint-mortise", "joint-dovetail", "joint-biscuit"],
+      "labels": ["Butt joint", "Mortise and tenon", "Dovetail", "Biscuit joint"],
+      "answer": 1,
+      "explain": "Mortise and tenon resists the racking that chairs suffer."
+    },
+    {
+      "type": "match",
+      "concepts": ["butt-joint", "dowel-joint", "mortise-and-tenon"],
+      "prompt": "Match each joint to how it holds",
+      "pairs": [
+        ["Butt joint", "Two faces meet and are glued or screwed"],
+        ["Dowel joint", "Round pins glued into holes in both pieces"],
+        ["Mortise and tenon", "A tongue fits into a hole"]
+      ],
+      "explain": "From simplest to strongest frame joint."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["dowel-joint"],
+      "statement": "Dowel joints are popular in factories because the holes are easy to drill by machine.",
+      "answer": true,
+      "explain": "Drilling matched holes is fast and precise on machines."
+    },
+    {
+      "type": "choice",
+      "concepts": ["mortise-and-tenon"],
+      "prompt": "Which drawing shows a dowel joint?",
+      "imageOptions": true,
+      "options": ["joint-finger", "joint-camlock", "joint-dowel", "joint-mortise"],
+      "labels": ["Finger joint", "Cam lock", "Dowel joint", "Mortise and tenon"],
+      "answer": 2,
+      "explain": "Two pins bridge the gap between the pieces."
+    }
+  ]
+}

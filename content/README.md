@@ -40,9 +40,12 @@ Preferred sites for `learn_more`: museum collection pages (V&A, The Met, Vitra D
 | `true_false` | `statement`, `answer` (true/false) | Says true or false |
 | `match` | `prompt`, `pairs` ([left, right]) | Pairs left and right items |
 | `timeline` | `prompt`, `items` ({id, name}), `answer` (ids, oldest first) | Puts items in order |
+| `label` | `prompt`, `drawing`, `answer` (a part id of that drawing) | Taps the named part on a drawing |
 
 Every exercise may add `explain` (shown after checking), `concepts` and `learn_more`.
-Chair drawings available for `image`, `imageOptions` and timeline item ids: `egypt`, `klismos`, `throne`, `windsor`, `chippendale` (see `src/Chair.tsx`).
+Drawings live in `src/drawings.json`, each split into named parts. Any drawing id can be used for `image`, `imageOptions`, timeline items and rewards; `label` exercises need a drawing with named parts. Parts listed later sit on top when tapped, so list small parts after the large ones around them.
+
+A lesson can be marked `"review": true` (exercises only, no new cards) or `"checkpoint": true`.
 Run `npm run check-content` after editing.
 
 Planned types: `spot_error`, `place_on_plan`, `numeric`, `estimate`, `palette`, `before_after`.

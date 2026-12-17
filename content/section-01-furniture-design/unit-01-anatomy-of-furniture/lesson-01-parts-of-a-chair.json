@@ -1,0 +1,99 @@
+{
+  "id": "s01-u01-l01",
+  "title": "Parts of a chair",
+  "reward": { "id": "side-chair", "name": "Side chair" },
+  "concepts": ["chair-zones", "stile", "crest-rail", "splat", "seat-rail", "stretcher"],
+  "learn": [
+    {
+      "type": "concept_card",
+      "concept": "chair-zones",
+      "title": "Three zones: base, seat, back",
+      "body": "Every chair has a base that carries the load to the floor, a seat that takes your weight, and usually a back that supports you. Designers name every piece in these zones, so they can talk precisely about how a chair is built.",
+      "image": "side-chair",
+      "tags": ["Vocabulary"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Parts of a side chair", "site": "Visual Dictionary Online", "url": "https://visualdictionaryonline.com/house/house-furniture/side-chair/parts.php" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "stile",
+      "title": "Stiles and the crest rail",
+      "body": "Stiles are the two upright pieces at the sides of the back. On many chairs they continue down to become the back legs. The crest rail, also called the top rail, is the horizontal piece across the top of the back.",
+      "image": "side-chair",
+      "labels": ["Stile", "Crest rail"],
+      "tags": ["Back"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Chair backs", "site": "Winterthur Museum", "url": "https://bfa.winterthur.org/furniture-guide/chair-backs" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "splat",
+      "title": "Splat or spindles",
+      "body": "The space between the stiles is filled in different ways. A splat is a flat, central upright board, often shaped or pierced. Thin turned rods are called spindles, as on the Windsor chair.",
+      "image": "side-chair",
+      "labels": ["Splat"],
+      "tags": ["Back"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "Chair backs", "site": "Winterthur Museum", "url": "https://bfa.winterthur.org/furniture-guide/chair-backs" }
+      ]
+    },
+    {
+      "type": "concept_card",
+      "concept": "seat-rail",
+      "title": "Seat rails and stretchers",
+      "body": "Seat rails, also called the apron, run just under the seat and join the legs into a rigid frame. Stretchers join the legs lower down and stop them from spreading apart.",
+      "image": "side-chair",
+      "labels": ["Seat rail", "Stretcher"],
+      "tags": ["Base", "Frame"],
+      "sources": [{ "book": "Furniture Design", "author": "Jim Postell", "page": "TODO" }],
+      "learn_more": [
+        { "title": "The language of furniture construction", "site": "Fine Woodworking", "url": "https://finewoodworking.com/2011/06/02/the-language-of-furniture-construction" }
+      ]
+    }
+  ],
+  "practice": [
+    { "type": "label", "concepts": ["crest-rail"], "prompt": "Tap the crest rail", "drawing": "side-chair", "answer": "crest-rail", "explain": "The crest rail runs across the top of the back." },
+    { "type": "label", "concepts": ["splat"], "prompt": "Tap the splat", "drawing": "side-chair", "answer": "splat", "explain": "The splat is the central upright board of the back." },
+    { "type": "label", "concepts": ["stretcher"], "prompt": "Tap a stretcher", "drawing": "side-chair", "answer": "stretcher", "explain": "Stretchers join the legs low down." },
+    {
+      "type": "match",
+      "concepts": ["stile", "crest-rail", "splat", "seat-rail"],
+      "prompt": "Match each part to where it sits",
+      "pairs": [
+        ["Stile", "Upright at the side of the back"],
+        ["Crest rail", "Across the top of the back"],
+        ["Splat", "Upright board in the middle of the back"],
+        ["Seat rail", "Just under the seat, between the legs"]
+      ],
+      "explain": "Uprights are stiles, the top is the crest rail, the centre is the splat, and the frame under the seat is the seat rail."
+    },
+    {
+      "type": "choice",
+      "concepts": ["stile"],
+      "prompt": "On many chairs, what do the stiles continue down to become?",
+      "options": ["The back legs", "The stretchers", "The seat", "The arms"],
+      "answer": 0,
+      "explain": "A stile often runs in one piece from the top of the back to the floor."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["splat"],
+      "statement": "A Windsor chair's back is filled with a single wide splat.",
+      "answer": false,
+      "explain": "A Windsor back is filled with thin spindles."
+    },
+    {
+      "type": "choice",
+      "concepts": ["seat-rail"],
+      "prompt": "What is another name for the seat rails?",
+      "options": ["Apron", "Crest", "Plinth", "Carcass"],
+      "answer": 0,
+      "explain": "The seat rails together form the apron."
+    }
+  ]
+}

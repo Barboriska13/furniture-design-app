@@ -1,0 +1,51 @@
+{
+  "id": "s01-u01-l08",
+  "title": "Review: anatomy",
+  "review": true,
+  "reward": null,
+  "concepts": [],
+  "learn": [],
+  "practice": [
+    { "type": "label", "concepts": ["stile"], "prompt": "Tap a stile", "drawing": "side-chair", "answer": "stile", "explain": "Stiles are the uprights at the sides of the back." },
+    { "type": "label", "concepts": ["seat-rail"], "prompt": "Tap the seat rail", "drawing": "side-chair", "answer": "seat-rail", "explain": "The seat rail runs just under the seat." },
+    { "type": "label", "concepts": ["pedestal-table"], "prompt": "Tap the pedestal", "drawing": "table-pedestal", "answer": "pedestal", "explain": "The central column." },
+    { "type": "label", "concepts": ["drawer"], "prompt": "Tap the drawer", "drawing": "cabinet", "answer": "drawer", "explain": "The drawer sits above the doors in this cabinet." },
+    {
+      "type": "match",
+      "concepts": ["compression", "racking", "splay", "mortise-and-tenon"],
+      "prompt": "Match each problem to a design answer",
+      "pairs": [
+        ["Frame leaning sideways", "Mortise-and-tenon joints"],
+        ["Chair tipping easily", "Splayed legs"],
+        ["Shelf sagging", "A support in the middle"],
+        ["Drawer front pulling off", "Dovetails"]
+      ],
+      "explain": "Each failure has a classic fix."
+    },
+    {
+      "type": "choice",
+      "concepts": ["frameless"],
+      "prompt": "Doors hung directly on the carcass sides mean the cabinet is…",
+      "options": ["Frameless", "Face-framed", "A trestle", "A pedestal"],
+      "answer": 0,
+      "explain": "No front frame: frameless."
+    },
+    {
+      "type": "true_false",
+      "concepts": ["butt-joint"],
+      "statement": "A plain butt joint is the strongest way to join a chair leg to a rail.",
+      "answer": false,
+      "explain": "It is the weakest; chairs use mortise and tenon."
+    },
+    {
+      "type": "choice",
+      "concepts": ["trestle-table"],
+      "prompt": "Which drawing shows a table on two end supports?",
+      "imageOptions": true,
+      "options": ["table-pedestal", "table-apron", "table-trestle", "cabinet"],
+      "labels": ["Pedestal table", "Leg-and-apron table", "Trestle table", "Cabinet"],
+      "answer": 2,
+      "explain": "Two trestles and a stretcher."
+    }
+  ]
+}

@@ -1,5 +1,13 @@
 # Changelog
 
+## v0.3.0 — 2026-12-17
+
+- Unit 1 "Anatomy of Furniture": 7 lessons, a review lesson and a checkpoint (23 cards, 62 exercises): parts of chairs, tables and cabinets, forces, stability, joinery
+- New exercise type "Label the part": tap a part on a drawing
+- 14 new drawings: side chair, three table types, cabinet, seven joints, forces, tipping
+- Apartment now collects tables and a cabinet as well as chairs
+- Review lessons on the path; content checker validates drawings, parts and match columns
+
 ## v0.2.2 — 2026-12-17
 
 - Rewrote two match exercises whose pairs were guessable from the type of answer (Coronation Chair, Chippendale)

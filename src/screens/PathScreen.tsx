@@ -1,7 +1,7 @@
 import { section } from '../content';
 import type { Lesson } from '../types';
 import { liveStreak, useProgress } from '../store';
-import { IconBolt, IconCheck, IconFlame, IconLock, IconTrophy } from '../icons';
+import { IconBolt, IconCheck, IconFlame, IconLock, IconReview, IconTrophy } from '../icons';
 import { Chair } from '../Chair';
 
 const OFFSETS = [0, -56, -84, -56, 0, 56, 84, 56];
@@ -72,7 +72,9 @@ export function PathScreen({ onStart }: { onStart: (lesson: Lesson) => void }) {
                         onClick={() => onStart(l)}
                         aria-label={`${l.title}${done ? ', completed' : current ? ', current lesson' : ', locked'}`}
                       >
-                        {l.checkpoint ? (
+                        {l.review && !done ? (
+                          <IconReview size={28} color={current ? '#fff' : '#8A867F'} />
+                        ) : l.checkpoint ? (
                           <IconTrophy size={28} color={done || current ? '#fff' : '#8A867F'} />
                         ) : done ? (
                           <IconCheck size={28} color="#fff" />
@@ -87,10 +89,16 @@ export function PathScreen({ onStart }: { onStart: (lesson: Lesson) => void }) {
                         <div className="start-card">
                           <div className="start-title">{l.title}</div>
                           <div className="muted small">
-                            {l.checkpoint ? 'Checkpoint' : `Lesson ${i + 1} of ${u.lessons.length - 1}`}
+                            {l.checkpoint
+                              ? 'Checkpoint'
+                              : l.review
+                                ? 'Review lesson'
+                                : `Lesson ${u.lessons.slice(0, i + 1).filter((x) => !x.checkpoint && !x.review).length} of ${
+                                    u.lessons.filter((x) => !x.checkpoint && !x.review).length
+                                  }`}
                           </div>
                           <button className="btn btn-yellow btn-small" onClick={() => onStart(l)}>
-                            START · +{l.checkpoint ? 20 : 15} XP
+                            START · +{l.checkpoint ? 20 : l.review ? 10 : 15} XP
                           </button>
                         </div>
                       )}

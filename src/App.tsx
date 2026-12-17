@@ -15,7 +15,7 @@ function lessonRun(l: Lesson): Run {
     title: l.title,
     lessonId: l.id,
     reward: l.reward,
-    xp: l.checkpoint ? 20 : 15,
+    xp: l.checkpoint ? 20 : l.review ? 10 : 15,
     cards: l.learn,
     exercises: l.practice.map((ex, i) => ({ key: `${l.id}:${i}`, ex })),
   };
