@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.2.2 — 2026-12-17
+
+- Rewrote two match exercises whose pairs were guessable from the type of answer (Coronation Chair, Chippendale)
+- Content rule: each column of a match holds one kind of item
+
 ## v0.2.1 — 2026-12-10
 
 - Replaced learn-more links that did not open on phones (Westminster Abbey, Egypt Centre Swansea) with Wikipedia, Britannica, Brooklyn Museum and British Museum pages

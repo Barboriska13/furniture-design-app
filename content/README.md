@@ -49,5 +49,7 @@ Planned types: `spot_error`, `place_on_plan`, `numeric`, `estimate`, `palette`, 
 
 ## Rules
 
+- **Match exercises must need knowledge.** Every left item is the same kind of thing, and so is every right item (parts ↔ jobs, terms ↔ descriptions, chairs ↔ facts). Never mix kinds in one column, such as a name, a year and a style, because the pairs then give themselves away.
+
 - Texts and images are original or licensed; nothing is copied from the source books.
 - Every date, dimension and attribution carries a `source` with book and page before release.

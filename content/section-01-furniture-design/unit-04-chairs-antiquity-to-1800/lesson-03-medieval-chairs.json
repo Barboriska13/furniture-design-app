@@ -189,22 +189,22 @@
         "coronation-chair",
         "gothic-chair"
       ],
-      "prompt": "Match each clue to the Coronation Chair",
+      "prompt": "Match each feature of the Coronation Chair to its purpose",
       "pairs": [
         [
-          "Commissioned by",
-          "Edward I"
+          "Gabled back with pinnacles",
+          "Echoes Gothic church architecture"
         ],
         [
-          "Made around",
-          "1300"
+          "Open space under the seat",
+          "Held the Stone of Scone"
         ],
         [
-          "Style",
-          "Gothic"
+          "Gold leaf and coloured glass",
+          "Displayed royal splendour"
         ]
       ],
-      "explain": "Edward I's oak Gothic chair of about 1300."
+      "explain": "Every feature served the chair's role as a royal, sacred seat."
     }
   ]
 }
