@@ -78,3 +78,19 @@ export function finishLesson(opts: { lessonId?: string; xp: number; reward?: str
 export function resetProgress() {
   save(empty);
 }
+
+/** A text code holding all progress, for moving it to another device or keeping it safe. */
+export function exportProgress(): string {
+  return btoa(unescape(encodeURIComponent(JSON.stringify(state))));
+}
+
+export function importProgress(code: string): boolean {
+  try {
+    const p = JSON.parse(decodeURIComponent(escape(atob(code.trim()))));
+    if (typeof p !== 'object' || !Array.isArray(p.completed)) return false;
+    save({ ...empty, ...p });
+    return true;
+  } catch {
+    return false;
+  }
+}

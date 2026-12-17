@@ -1,6 +1,7 @@
 import { allLessons } from '../content';
 import { Chair } from '../Chair';
-import { liveStreak, resetProgress, useProgress } from '../store';
+import { useState } from 'react';
+import { exportProgress, importProgress, liveStreak, resetProgress, useProgress } from '../store';
 import { Header } from './PathScreen';
 
 // Every reward in course order: the apartment fills up as lessons are finished.
@@ -121,6 +122,21 @@ export function ReviewScreen({ onStart }: { onStart: () => void }) {
 
 export function ProfileScreen() {
   const p = useProgress();
+  const [note, setNote] = useState('');
+  const copyCode = async () => {
+    const code = exportProgress();
+    try {
+      await navigator.clipboard.writeText(code);
+      setNote('Progress code copied. Keep it somewhere safe, for example in your notes.');
+    } catch {
+      window.prompt('Copy this progress code:', code);
+    }
+  };
+  const restore = () => {
+    const code = window.prompt('Paste your progress code:');
+    if (!code) return;
+    setNote(importProgress(code) ? 'Progress restored.' : 'That code did not work. Check that it was copied whole.');
+  };
   const lessons = allLessons.length;
   return (
     <div className="screen">
@@ -146,6 +162,21 @@ export function ProfileScreen() {
             <div className="overline">CHAIRS</div>
             <div className="stat-num">{p.rewards.length}</div>
           </div>
+        </div>
+        <div className="card">
+          <div className="start-title">Back up your progress</div>
+          <p className="muted small" style={{ margin: 0 }}>
+            Copy a code before reinstalling the app or switching phones, then restore it in the new app.
+          </p>
+          <div className="grid2">
+            <button className="btn btn-primary btn-small" onClick={copyCode}>
+              COPY CODE
+            </button>
+            <button className="btn btn-ghost btn-small" onClick={restore}>
+              RESTORE
+            </button>
+          </div>
+          {note && <p className="small" role="status" style={{ margin: 0 }}>{note}</p>}
         </div>
         <button
           className="btn btn-ghost"

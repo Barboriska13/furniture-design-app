@@ -24,7 +24,9 @@ The full curriculum spec lives in the Claude doc
 - **Android:** [download the newest APK](https://github.com/Barboriska13/furniture-design-app/releases/latest/download/furniture-design.apk) and open it on the phone (allow installs from unknown sources). Every version is listed under **Releases**.
 - **Web:** https://barboriska13.github.io/furniture-design-app/ (after Pages is switched on: Settings → Pages → Source: GitHub Actions).
 
-Progress (XP, streak, finished lessons, apartment) is saved on the device.
+Progress (XP, streak, finished lessons, apartment) is saved on the device. Installing a newer APK over the old one keeps it (from v0.3.1 on). Profile → Back up your progress gives a code to restore progress after a reinstall or on another phone.
+
+The APK is signed with `android/app/fixed-signing.keystore`, committed on purpose so every build can update the last one. It is a debug-grade key for a non-commercial app; a store release would need a private key kept in GitHub Secrets.
 
 ## Run locally
 

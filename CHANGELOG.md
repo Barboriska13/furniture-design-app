@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3.1 — 2026-12-18
+
+- Every APK is now signed with the same key and gets a higher build number, so a new APK installs as an update and keeps progress. Builds before 0.3.1 used a random key: moving from them needs one uninstall
+- Profile: back up progress as a code and restore it
+
 ## v0.3.0 — 2026-12-17
 
 - Unit 1 "Anatomy of Furniture": 7 lessons, a review lesson and a checkpoint (23 cards, 62 exercises): parts of chairs, tables and cabinets, forces, stability, joinery

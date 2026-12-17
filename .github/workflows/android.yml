@@ -41,7 +41,10 @@ jobs:
 
       - name: Build APK
         working-directory: android
+        env:
+          VERSION_CODE: ${{ github.run_number }}
         run: |
+          export VERSION_NAME=$(node -p "require('../package.json').version")
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
 
